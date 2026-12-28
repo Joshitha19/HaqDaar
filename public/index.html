@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HaqDaar — Know your schemes. See the proof.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&family=Lora:ital,wght@0,500;1,500;1,600&family=Noto+Sans+Devanagari:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tiro+Telugu:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- SCREEN: HOME (Full-bleed Edge-to-Edge Hero + NGO Layout) -->
+  <section id="screen-home" class="screen">
+    <div class="hero-card-wrap">
+      <div class="hero-photo-backdrop" aria-hidden="true">
+        <img src="/images/hero-rural.jpg" alt="" />
+        <div class="hero-photo-fade"></div>
+      </div>
+
+      <!-- Transparent Glassmorphic Floating Navbar -->
+      <header class="hero-topbar">
+        <div class="brand" id="brandHomeBtn" role="button" tabindex="0">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+              <circle cx="9.5" cy="9.5" r="4.5" fill="currentColor" opacity="0.95"/>
+              <circle cx="18.5" cy="9.5" r="4.5" fill="currentColor" opacity="0.72"/>
+              <circle cx="9.5" cy="18.5" r="4.5" fill="currentColor" opacity="0.72"/>
+              <circle cx="18.5" cy="18.5" r="4.5" fill="currentColor" opacity="0.95"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">HaqDaar</span>
+            <span class="brand-tag" data-i18n="brand_tag">Know your schemes. See the proof.</span>
+          </span>
+        </div>
+
+        <nav class="top-nav" aria-label="Primary navigation">
+          <button type="button" class="nav-link" id="navHomeBtn" data-i18n="nav_home">Home</button>
+          <button type="button" class="nav-link" id="navProblemBtn" data-i18n="nav_problem">Problem</button>
+          <button type="button" class="nav-link" id="navSchemesBtn" data-i18n="nav_admin_schemes">Admin Schemes</button>
+          <button type="button" class="nav-link" id="navUploadBtn" data-i18n="nav_upload_pdf">Upload PDF</button>
+          <select id="langSelect" class="lang-select" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="te">తెలుగు</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+          <span id="homeAuthStatus" class="auth-status-group"></span>
+          <button type="button" class="nav-link" id="navSignInBtn" data-i18n="nav_admin_signin">Admin Sign In</button>
+          <button type="button" class="btn btn-mint btn-sm" id="navDashboardBtn" data-i18n="nav_user_dashboard">User Dashboard</button>
+        </nav>
+      </header>
+
+      <!-- Upper Hero: Full-Width Blended Rural Portrait + Giant Condensed Headline -->
+      <div class="hero-upper">
+        <div class="hero-upper-content">
+          <div class="hero-headline-col">
+            <h1 class="display-title" data-i18n-html="hero_title_html">
+              KNOW YOUR<br />
+              SCHEMES. SEE<br />
+              THE EXACT<br />
+              PROOF.
+            </h1>
+            <div class="hero-cta-row">
+              <button id="heroLearnMoreBtn" type="button" class="btn btn-light" data-i18n="hero_learn_more">Learn More</button>
+              <button id="startWorkerBtn" type="button" class="btn btn-mint" data-i18n="hero_check_elig">Check Eligibility</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower Hero: Problem Mission + Concentric Photo Orbit (Left) | Coral Stats + Rural Photo (Right) -->
+      <div class="hero-lower">
+        <div class="hero-lower-left">
+          <p class="hero-mission" data-i18n="hero_mission">
+            People miss government benefits because eligibility rules are buried in long PDFs. Chatbots can guess wrong and cannot prove answers. HaqDaar checks fixed, human-approved rules and shows the exact quote and page number.
+          </p>
+
+          <div class="orbit-showcase" aria-hidden="true">
+            <div class="orbit-ring orbit-ring-3"></div>
+            <div class="orbit-ring orbit-ring-2"></div>
+            <div class="orbit-ring orbit-ring-1"></div>
+            <img class="orbit-thumb orbit-pos-1" src="/images/rural-farmer.jpg" alt="" />
+            <img class="orbit-thumb orbit-pos-2" src="/images/rural-worker.jpg" alt="" />
+            <img class="orbit-thumb orbit-pos-3" src="/images/rural-panchayat.jpg" alt="" />
+            <img class="orbit-thumb orbit-pos-4" src="/images/hero-rural.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="hero-lower-right">
+          <div class="stats-column">
+            <div class="big-stat">
+              <div class="big-stat-num">100%</div>
+              <div class="big-stat-label" data-i18n="stat_proof">FIXED RULE PROOF</div>
+            </div>
+            <div class="big-stat">
+              <div class="big-stat-num" id="heroApprovedCount">3+</div>
+              <div class="big-stat-label" data-i18n="stat_schemes">APPROVED SCHEMES</div>
+            </div>
+            <div class="big-stat">
+              <div class="big-stat-num">0</div>
+              <div class="big-stat-label" data-i18n="stat_privacy">CITIZEN DATA SAVED</div>
+            </div>
+          </div>
+
+          <div class="hero-side-photo">
+            <img src="/images/rural-worker.jpg" alt="Frontline worker checking government benefit rules with an Indian rural family" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container home-shell">
+
+      <!-- Section 2: Problem & Solution Pillars + Dotted Arrow (Matches Top-Right of Reference) -->
+      <section id="problemSection" class="problem-band">
+        <div class="problem-grid">
+          <div class="pillar-pair">
+            <article class="mini-pillar mini-pillar-warm">
+              <div class="mini-icon mini-icon-orange" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"/>
+                </svg>
+              </div>
+              <h2 data-i18n="prob_1_title">Why People Miss Out</h2>
+              <p data-i18n="prob_1_desc">Eligibility rules and exclusions sit buried across 20-page PDFs, and AI chatbots can guess wrong without showing proof.</p>
+            </article>
+
+            <article class="mini-pillar mini-pillar-mint">
+              <div class="mini-icon mini-icon-teal" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <polyline points="17 11 19 13 23 9"/>
+                </svg>
+              </div>
+              <h2 data-i18n="prob_2_title">Verified Rules Only</h2>
+              <p data-i18n="prob_2_desc">Gemini extracts candidate rules with quotes and page numbers. A scheme manager approves them before fixed TypeScript code decides.</p>
+            </article>
+          </div>
+
+          <div class="problem-statement">
+            <h2 class="statement-title" data-i18n="prob_statement">
+              TRANSPARENT SCHEME RIGHTS FOR EVERY INDIAN CITIZEN.
+            </h2>
+            <p class="muted" data-i18n="prob_note">
+              Ask only what approved schemes need—never Aadhaar, bank, or phone numbers. Missing details return Need more info, never a false pass or fail.
+            </p>
+          </div>
+        </div>
+
+        <!-- Decorative dotted connector path matching reference -->
+        <div class="dotted-connector" aria-hidden="true">
+          <svg viewBox="0 0 900 90" fill="none" preserveAspectRatio="none">
+            <path d="M 860 8 C 820 55, 620 40, 440 48 C 260 56, 120 35, 35 66" stroke="#1b6b4a" stroke-width="3" stroke-dasharray="6 9" stroke-linecap="round"/>
+            <path d="M 48 52 L 32 67 L 52 74" stroke="#1b6b4a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="connector-badge connector-badge-orange">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </span>
+          <span class="connector-badge connector-badge-mint">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+        </div>
+      </section>
+
+      <!-- Section 3: 3 Photo Action Cards (Matches Elimu Education Center / Community Training Cards) -->
+      <section class="action-cards-grid">
+        <article class="photo-card">
+          <div class="photo-card-media">
+            <img src="/images/rural-worker.jpg" alt="Frontline worker helping a rural family check scheme eligibility" />
+          </div>
+          <div class="photo-card-body">
+            <span class="role-pill" data-i18n="card_1_pill">Frontline Worker</span>
+            <h3 data-i18n="card_1_title">Check Family Eligibility</h3>
+            <p data-i18n="card_1_desc">Enter only needed details, confirm with the citizen, and see green, red, or amber results with exact PDF quotes.</p>
+            <button id="heroCardWorkerBtn" type="button" class="btn btn-mint btn-block" data-i18n="card_1_btn">Start Eligibility Check</button>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-card-media">
+            <img src="/images/rural-panchayat.jpg" alt="Scheme manager and village representatives reviewing scheme PDF guidelines" />
+          </div>
+          <div class="photo-card-body">
+            <span class="role-pill" data-i18n="card_2_pill">Scheme Manager</span>
+            <h3 data-i18n="card_2_title">Upload &amp; Review PDFs</h3>
+            <p data-i18n="card_2_desc">Upload official scheme PDFs for structured rule extraction, mark manual checks, and approve rules before live use.</p>
+            <button id="startManagerUploadBtn" type="button" class="btn btn-mint btn-block" data-i18n="card_2_btn">Upload Scheme PDF</button>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-card-media">
+            <img src="/images/rural-farmer.jpg" alt="Indian rural farmers standing in green fields" />
+          </div>
+          <div class="photo-card-body">
+            <span class="role-pill" data-i18n="card_3_pill">Active Rules</span>
+            <h3 data-i18n="card_3_title">Approved Schemes List</h3>
+            <p data-i18n="card_3_desc">Inspect approved schemes, exclusions, documents needed, and how-to-apply steps—including clearly marked SAMPLE rules.</p>
+            <button id="viewSchemesBtn" type="button" class="btn btn-mint btn-block"><span data-i18n="card_3_btn">Schemes List</span> (<span id="homeSchemeCount">0</span>)</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Section 4: Citizen Rights Quote + Privacy CTA -->
+      <section class="quote-band">
+        <div class="quote-left">
+          <h2 class="quote-heading" data-i18n="quote_heading">BUILT FOR EVERY INDIAN CITIZEN</h2>
+          <div class="quote-arrow" aria-hidden="true">→</div>
+        </div>
+        <div class="quote-right">
+          <blockquote class="field-quote" data-i18n="quote_text">
+            “Every eligible Indian citizen deserves to know their rightful government schemes—whether for education, healthcare, housing, livelihoods, women’s support, or senior welfare—without guessing. We confirm your details, see the exact line and page number from the official PDF, and prepare the right documents with proof.”
+          </blockquote>
+          <div class="quote-author" data-i18n="quote_author">HaqDaar — Rights &amp; Proof Workflow</div>
+          <div class="quote-sub" data-i18n="guidance_notice">Guidance only. Confirm with the official department.</div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <h2 class="cta-title" data-i18n="cta_title">READY TO CHECK ELIGIBILITY?</h2>
+        <p class="cta-sub" data-i18n="cta_sub">
+          No Aadhaar, bank, or phone numbers asked. Citizen details stay in memory only and are never saved.
+        </p>
+        <div class="cta-bar">
+          <div class="cta-note" data-i18n="guidance_notice">Guidance only. Confirm with the official department.</div>
+          <button id="footerCheckBtn" type="button" class="btn btn-dark btn-lg" data-i18n="cta_btn">Start Check Now</button>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- SHARED SUB-PAGE HEADER (Shown on Worker & Manager inner screens) -->
+  <header id="innerTopbar" class="inner-topbar hidden">
+    <div class="container inner-topbar-inner">
+      <div class="brand" id="innerBrandHomeBtn" role="button" tabindex="0">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+            <circle cx="9.5" cy="9.5" r="4.5" fill="currentColor" opacity="0.95"/>
+            <circle cx="18.5" cy="9.5" r="4.5" fill="currentColor" opacity="0.72"/>
+            <circle cx="9.5" cy="18.5" r="4.5" fill="currentColor" opacity="0.72"/>
+            <circle cx="18.5" cy="18.5" r="4.5" fill="currentColor" opacity="0.95"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">HaqDaar</span>
+          <span class="brand-tag" data-i18n="brand_tag">Know your schemes. See the proof.</span>
+        </span>
+      </div>
+      <div class="top-nav">
+        <button type="button" class="nav-link" id="innerHomeBtn" data-i18n="nav_home">Home</button>
+        <button type="button" class="nav-link" id="innerDashboardBtn" data-i18n="nav_user_dashboard">User Dashboard</button>
+        <button type="button" class="nav-link" id="innerSchemesBtn" data-i18n="nav_admin_schemes">Admin Schemes</button>
+        <select id="innerLangSelect" class="lang-select" aria-label="Select language">
+          <option value="en">English</option>
+          <option value="te">తెలుగు</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+        <span id="innerAuthStatus" class="auth-status-group"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="innerMain" class="container main-content hidden">
+    <div class="inner-subbar">
+      <button type="button" id="innerBackBtn" class="back-arrow-btn" aria-label="Go back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span data-i18n="go_back">Back</span>
+      </button>
+      <nav id="breadcrumbBar" class="breadcrumbs hidden" aria-label="Step progress"></nav>
+    </div>
+
+    <!-- ADMIN LOGIN SCREEN (DIRECT USERNAME + PASSWORD) -->
+    <section id="screen-auth" class="screen hidden">
+      <div class="card auth-card">
+        <div class="role-pill role-pill-warm" data-i18n="admin_login_pill">Admin Login</div>
+        <h1 class="section-title" data-i18n="admin_login_title">Admin Sign In</h1>
+        <p class="muted">
+          Users do not need to sign in right now. Admins sign in below to upload scheme PDFs, review rules, approve, or manage schemes.
+        </p>
+
+        <div id="authNoticeBox" class="status-box">
+          Default Admin Credentials — Username: <code>admin</code> • Password: <code>admin123</code>
+        </div>
+        <div id="authErrorBox" class="error-box hidden" role="alert"></div>
+
+        <form id="adminLoginForm" class="worker-form">
+          <div class="field-group">
+            <label for="adminUsername">Admin Username</label>
+            <input id="adminUsername" type="text" value="admin" autocomplete="username" required />
+          </div>
+          <div class="field-group">
+            <label for="adminPassword">Admin Password</label>
+            <input id="adminPassword" type="password" value="admin123" autocomplete="current-password" required />
+          </div>
+          <div class="form-actions">
+            <button type="button" id="authBackHomeBtn" class="btn btn-light" data-i18n="back_home">Back to Home</button>
+            <button type="submit" id="adminLoginSubmitBtn" class="btn btn-dark btn-lg" data-i18n="admin_login_btn">Sign In as Admin</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- USER DASHBOARD -->
+    <section id="screen-user-dashboard" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill" data-i18n="dash_role_pill">User Dashboard • HaqDaar pre-check</div>
+            <h1 class="section-title"><span data-i18n="dash_welcome">Welcome, </span><span id="userDashName">User</span></h1>
+            <p class="muted" id="userDashEmail"></p>
+          </div>
+          <span class="status-badge status-eligible">ROLE: USER</span>
+        </div>
+        <p class="muted" data-i18n="dash_sub">
+          Demo with made-up data only. Approval here means HaqDaar pre-check, not government approval. Profile form details are discarded after you apply; sign in with an account anytime to view your past applications and history.
+        </p>
+
+        <div class="live-fetch-box" id="userAccountBox">
+          <div class="card-header" style="margin-bottom:8px;">
+            <div>
+              <strong id="userAccountHeading">Guest Mode (No login required)</strong>
+              <p class="muted" id="userAccountSub" style="margin:2px 0 0;">Sign in or create an account if you want to return later and see your past applications &amp; notifications.</p>
+            </div>
+            <div class="role-actions">
+              <button type="button" id="toggleUserAuthPanelBtn" class="btn btn-light btn-sm">User Sign In / Create Account</button>
+              <button type="button" id="userSignOutBtn" class="btn btn-light btn-sm hidden">User Sign Out</button>
+            </div>
+          </div>
+
+          <div id="userAuthPanel" class="hidden" style="margin-top:12px;">
+            <div class="auth-tabs">
+              <button type="button" class="auth-tab active" data-user-auth-tab="login">Sign In</button>
+              <button type="button" class="auth-tab" data-user-auth-tab="register">Create Account</button>
+            </div>
+            <div id="userAuthErrorBox" class="error-box hidden" role="alert" style="margin-bottom:10px;"></div>
+            <form id="userAuthForm" class="worker-form">
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label for="userAuthUsername">Username or Email</label>
+                  <input id="userAuthUsername" type="text" placeholder="e.g. asha19" autocomplete="username" required />
+                </div>
+                <div class="field-group">
+                  <label for="userAuthPassword">Password</label>
+                  <input id="userAuthPassword" type="password" placeholder="At least 4 characters" autocomplete="current-password" required />
+                </div>
+                <div class="field-group hidden" id="userAuthDisplayNameGroup">
+                  <label for="userAuthDisplayName">Display Name (optional)</label>
+                  <input id="userAuthDisplayName" type="text" placeholder="e.g. Asha Kumari" />
+                </div>
+                <div class="field-group hidden" id="userAuthEmailGroup">
+                  <label for="userAuthEmail">Email (optional, for decision updates)</label>
+                  <input id="userAuthEmail" type="email" placeholder="e.g. asha.demo@gmail.com" />
+                </div>
+              </div>
+              <div class="form-actions" style="margin-top:12px;">
+                <button type="button" id="cancelUserAuthBtn" class="btn btn-light btn-sm">Cancel</button>
+                <button type="submit" id="userAuthSubmitBtn" class="btn btn-mint btn-sm">Sign In</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-card">
+            <h3 data-i18n="dash_p1_title">1. Profile</h3>
+            <p data-i18n="dash_p1_desc">Enter your name, age, gender, occupation, income, and optional last 4 digits of IDs.</p>
+            <button type="button" id="dashGoProfileBtn" class="btn btn-mint" data-i18n="dash_p1_btn">Open Profile</button>
+          </div>
+          <div class="dash-card">
+            <h3 data-i18n="dash_p2_title">2. Eligible Schemes</h3>
+            <p data-i18n="dash_p2_desc">See Eligible, Need more info, and Not eligible schemes from your profile with exact rule proof.</p>
+            <button type="button" id="dashGoEligibleBtn" class="btn btn-dark" data-i18n="dash_p2_btn">View Eligible Schemes</button>
+          </div>
+          <div class="dash-card">
+            <h3 data-i18n="dash_p3_title">3. Quick Check (Any Member)</h3>
+            <p data-i18n="dash_p3_desc">Check eligibility quickly for another family member without saving a profile.</p>
+            <button type="button" id="dashGoQuickCheckBtn" class="btn btn-light" data-i18n="dash_p3_btn">Quick Check</button>
+          </div>
+          <div class="dash-card">
+            <h3 data-i18n="dash_p4_title">4. My Applications</h3>
+            <p data-i18n="dash_p4_desc">Track Pending, Approved, and Declined HaqDaar pre-check applications and fix &amp; reapply.</p>
+            <button type="button" id="dashGoAppsBtn" class="btn btn-mint" data-i18n="dash_p4_btn">Open My Applications</button>
+          </div>
+          <div class="dash-card">
+            <h3 data-i18n="dash_p5_title">5. Notifications</h3>
+            <p data-i18n="dash_p5_desc">View in-app updates when an admin reviews your application.</p>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="dashGoNotifsBtn" class="btn btn-mint" data-i18n="dash_p5_btn">Open Notifications</button>
+              <span id="userUnreadNotifPill" class="count-pill count-pill-pending hidden">0 unread</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USER SCREEN: PROFILE -->
+    <section id="screen-profile" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill" data-i18n="prof_pill">User Profile • Demo Data Only</div>
+            <h1 class="section-title" data-i18n="prof_title">Your Citizen Profile</h1>
+            <p class="muted" data-i18n="prof_sub">Demo with made-up data only. Optional ID fields accept the last 4 digits/characters only—never enter full numbers.</p>
+          </div>
+          <div class="role-actions">
+            <button type="button" id="clearProfileBtn" class="btn btn-light">Discard Details</button>
+            <button type="button" id="profileBackDashBtn" class="btn btn-light" data-i18n="back_dash">Back to Dashboard</button>
+          </div>
+        </div>
+
+        <div id="profileErrorBox" class="error-box hidden" role="alert"></div>
+        <div id="profileSuccessBox" class="success-box hidden"></div>
+
+        <div class="voice-box" id="profileVoiceBox">
+          <div class="voice-top">
+            <div>
+              <strong data-i18n="voice_title">Voice Input (English / తెలుగు / हिन्दी)</strong>
+              <p class="muted" style="margin:2px 0 0;" data-i18n="voice_hint">Click the microphone to speak or type your details—HaqDaar pre-fills this form for you to confirm.</p>
+            </div>
+          </div>
+          <div class="voice-text-row">
+            <input id="profileVoiceTextInput" type="text" data-i18n-placeholder="voice_text_placeholder" placeholder="Or type/paste spoken sentence (e.g. I am Asha, 20, female student, income 90000 in Telangana)" />
+            <button type="button" id="profileVoiceBtn" class="voice-mic-btn" aria-label="Start voice input" aria-pressed="false" title="Speak details">
+              <svg class="voice-icon-mic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+              <svg class="voice-icon-stop hidden" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2"/>
+              </svg>
+            </button>
+            <button type="button" id="profileVoiceTextBtn" class="btn btn-light" data-i18n="voice_text_btn">Fill Form</button>
+          </div>
+          <div id="profileVoiceStatus" class="muted hidden" style="margin-top:8px;"></div>
+        </div>
+
+        <form id="userProfileForm" class="worker-form">
+          <div class="form-grid-2">
+            <div class="field-group">
+              <label for="profName" data-i18n="prof_name">Full Name</label>
+              <input id="profName" type="text" placeholder="e.g. Asha Kumari" />
+            </div>
+            <div class="field-group">
+              <label for="profGender" data-i18n="prof_gender">Gender</label>
+              <select id="profGender">
+                <option value="">Select gender</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profDob" data-i18n="prof_dob">Date of Birth</label>
+              <input id="profDob" type="date" />
+            </div>
+            <div class="field-group">
+              <label for="profAge" data-i18n="prof_age">Age (years)</label>
+              <input id="profAge" type="number" min="0" max="130" placeholder="Auto-filled from DOB or enter age" />
+            </div>
+            <div class="field-group">
+              <label for="profState" data-i18n="prof_state">State</label>
+              <input id="profState" type="text" placeholder="e.g. Karnataka" />
+            </div>
+            <div class="field-group">
+              <label for="profDistrict" data-i18n="prof_district">District</label>
+              <input id="profDistrict" type="text" placeholder="e.g. Mysuru" />
+            </div>
+            <div class="field-group">
+              <label for="profEmail" data-i18n="prof_email">Email (for demo updates)</label>
+              <input id="profEmail" type="email" placeholder="e.g. asha.demo@gmail.com" />
+            </div>
+            <div class="field-group">
+              <label for="profPhone" data-i18n="prof_phone">Phone</label>
+              <input id="profPhone" type="tel" placeholder="e.g. 9000000001 (made-up)" />
+            </div>
+            <div class="field-group">
+              <label for="profOccupation" data-i18n="prof_occupation">Occupation</label>
+              <select id="profOccupation">
+                <option value="">Select occupation</option>
+                <option value="student">Student</option>
+                <option value="worker">Worker</option>
+                <option value="farmer">Farmer</option>
+                <option value="self_employed">Self-employed</option>
+                <option value="unemployed">Unemployed</option>
+                <option value="retired">Retired</option>
+                <option value="others">Others</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profIncome" data-i18n="prof_income">Annual Household Income (INR)</label>
+              <input id="profIncome" type="number" min="0" step="100" placeholder="e.g. 90000" />
+            </div>
+            <div class="field-group">
+              <label for="profCategory" data-i18n="prof_category">Category</label>
+              <select id="profCategory">
+                <option value="">Select category</option>
+                <option value="General">General</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="EWS">EWS</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profLand" data-i18n="prof_land">Land Owned (acres)</label>
+              <input id="profLand" type="number" min="0" step="0.1" placeholder="e.g. 1.5" />
+            </div>
+            <div class="field-group">
+              <label for="profStudent" data-i18n="prof_student">Currently a Student?</label>
+              <select id="profStudent">
+                <option value="">Not sure / Skip</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profDisability" data-i18n="prof_disability">Person with Disability?</label>
+              <select id="profDisability">
+                <option value="">Not sure / Skip</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="profTaxpayer" data-i18n="prof_taxpayer">Pays Income Tax?</label>
+              <select id="profTaxpayer">
+                <option value="">Not sure / Skip</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="id-last4-box">
+            <h3 data-i18n="prof_last4_title">Optional Made-Up ID References (Last 4 Digits Only)</h3>
+            <p class="muted" style="margin-bottom: 12px;" data-i18n="prof_last4_sub">Never enter or store full Aadhaar, PAN, Ration Card, or ABHA numbers. Only 4 characters/digits are accepted.</p>
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="profAadhaarLast4" data-i18n="prof_aadhaar">Aadhaar (last 4 digits only)</label>
+                <input id="profAadhaarLast4" type="text" maxlength="4" inputmode="numeric" placeholder="e.g. 1234" />
+              </div>
+              <div class="field-group">
+                <label for="profPanLast4" data-i18n="prof_pan">PAN (last 4 characters only)</label>
+                <input id="profPanLast4" type="text" maxlength="4" placeholder="e.g. 999K" />
+              </div>
+              <div class="field-group">
+                <label for="profRationLast4" data-i18n="prof_ration">Ration Card (last 4 characters only)</label>
+                <input id="profRationLast4" type="text" maxlength="4" placeholder="e.g. 4321" />
+              </div>
+              <div class="field-group">
+                <label for="profAbhaLast4" data-i18n="prof_abha">ABHA (last 4 digits only)</label>
+                <input id="profAbhaLast4" type="text" maxlength="4" inputmode="numeric" placeholder="e.g. 5678" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="profileBackDashBtn2" class="btn btn-light" data-i18n="back_dash">Back to Dashboard</button>
+            <div class="role-actions">
+              <button type="submit" id="saveProfileBtn" class="btn btn-mint btn-lg" data-i18n="save_profile">Save Profile</button>
+              <button type="button" id="profileToEligibleBtn" class="btn btn-dark btn-lg" data-i18n="check_eligible_schemes">Check Eligible Schemes</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- USER SCREEN: ELIGIBLE SCHEMES FROM PROFILE -->
+    <section id="screen-eligible" class="screen hidden">
+      <div class="results-header card">
+        <div>
+          <div class="role-pill" data-i18n="elig_pill">HaqDaar pre-check • Profile Match</div>
+          <h1 class="section-title"><span data-i18n="elig_title">Eligible Schemes</span> <span id="eligiblePersonTag" class="person-tag"></span></h1>
+          <p class="muted" id="eligibleSummaryText">Checked deterministically against your saved profile. Expand any proof to see the exact rule, quote, and page number.</p>
+        </div>
+        <div class="results-header-actions">
+          <button type="button" id="eligibleEditProfileBtn" class="btn btn-light" data-i18n="edit_profile">Edit Profile</button>
+          <button type="button" id="eligibleMyAppsBtn" class="btn btn-mint" data-i18n="my_apps_title">My Applications</button>
+          <button type="button" id="eligibleBackDashBtn" class="btn btn-dark" data-i18n="nav_user_dashboard">User Dashboard</button>
+        </div>
+      </div>
+
+      <div id="eligibleResultsList" class="results-list"></div>
+    </section>
+
+    <!-- USER SCREEN: APPLY / FIX & REAPPLY -->
+    <section id="screen-apply" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill" data-i18n="apply_pill">HaqDaar pre-check • Application</div>
+            <h1 class="section-title" id="applyScreenTitle" data-i18n="apply_title">Apply for Scheme</h1>
+            <p class="muted" id="applySchemeSubtitle"></p>
+          </div>
+          <button type="button" id="applyBackBtn" class="btn btn-light" data-i18n="back_eligible">Back to Eligible Schemes</button>
+        </div>
+
+        <div class="status-box" data-i18n="apply_no_upload">
+          Upload a sample PDF or image for each required document — checked in memory with OCR (files are never saved). Approval here is a HaqDaar pre-check, not government approval.
+        </div>
+        <div id="applyErrorBox" class="error-box hidden" role="alert"></div>
+
+        <div id="applySchemeSummary" class="approve-summary"></div>
+
+        <form id="applyForm" class="worker-form">
+          <div>
+            <h2 data-i18n="apply_docs_heading">Required Documents &amp; OCR Check</h2>
+            <p class="muted" id="applyDocsProgressText" style="margin-bottom: 10px;"></p>
+            <div id="applyDocsChecklist" class="doc-checklist"></div>
+          </div>
+
+          <label class="checkbox-row">
+            <input id="applyConsentCheckbox" type="checkbox" required />
+            <span data-i18n="apply_consent_text">I confirm these made-up demo details are accurate for a HaqDaar pre-check (not government approval).</span>
+          </label>
+
+          <div id="applyReadinessBox" class="status-box"></div>
+
+          <div class="form-actions">
+            <button type="button" id="applyCancelBtn" class="btn btn-light" data-i18n="back_eligible">Back to Eligible Schemes</button>
+            <button type="submit" id="applySubmitBtn" class="btn btn-mint btn-lg" data-i18n="apply_submit_btn">Submit Application</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- USER SCREEN: MY APPLICATIONS -->
+    <section id="screen-applications" class="screen hidden">
+      <div class="results-header card">
+        <div>
+          <div class="role-pill" data-i18n="my_apps_pill">HaqDaar pre-check • Tracking</div>
+          <h1 class="section-title" data-i18n="my_apps_title">My Applications</h1>
+          <p class="muted" data-i18n="my_apps_sub">One application per scheme. Declined applications show the reason and missing documents so you can fix and reapply.</p>
+        </div>
+        <div class="results-header-actions">
+          <button type="button" id="appsEligibleBtn" class="btn btn-mint" data-i18n="elig_title">Eligible Schemes</button>
+          <button type="button" id="appsBackDashBtn" class="btn btn-dark" data-i18n="nav_user_dashboard">User Dashboard</button>
+        </div>
+      </div>
+
+      <div id="myAppsErrorBox" class="error-box hidden" role="alert"></div>
+      <div id="myAppsSuccessBox" class="success-box hidden"></div>
+      <div id="myApplicationsList" class="results-list"></div>
+    </section>
+
+    <!-- USER SCREEN: IN-APP NOTIFICATIONS -->
+    <section id="screen-notifications" class="screen hidden">
+      <div class="results-header card">
+        <div>
+          <div class="role-pill" data-i18n="notif_pill">HaqDaar pre-check • Updates</div>
+          <h1 class="section-title" data-i18n="notif_title">Notifications</h1>
+          <p class="muted" id="notifsSummaryText" data-i18n="notif_sub">Updates when an admin approves or declines your HaqDaar pre-check application.</p>
+        </div>
+        <div class="results-header-actions">
+          <button type="button" id="markAllNotifsReadBtn" class="btn btn-light" data-i18n="notif_mark_all">Mark all read</button>
+          <button type="button" id="notifsToAppsBtn" class="btn btn-mint" data-i18n="my_apps_title">My Applications</button>
+          <button type="button" id="notifsBackDashBtn" class="btn btn-dark" data-i18n="nav_user_dashboard">User Dashboard</button>
+        </div>
+      </div>
+
+      <div id="notificationsList" class="results-list"></div>
+    </section>
+
+    <!-- ADMIN DASHBOARD -->
+    <section id="screen-admin-dashboard" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill role-pill-warm" data-i18n="admin_dash_pill">Admin Dashboard • HaqDaar pre-check</div>
+            <h1 class="section-title"><span data-i18n="admin_dash_title">Admin Console</span> — <span id="adminDashName">Admin</span></h1>
+            <p class="muted" id="adminDashEmail"></p>
+          </div>
+          <span class="status-badge status-need-more-info">ROLE: ADMIN</span>
+        </div>
+        <p class="muted">
+          The solver recommends; the admin makes the <strong>HaqDaar pre-check</strong> decision. Gemini never decides eligibility.
+        </p>
+        <div class="dash-grid">
+          <div class="dash-card">
+            <h3>1. Upload Scheme PDF</h3>
+            <p>Upload a scheme PDF so Gemini extracts candidate rules with quotes and page numbers.</p>
+            <button type="button" id="adminDashUploadBtn" class="btn btn-mint" data-i18n="nav_upload_pdf">Upload PDF</button>
+          </div>
+          <div class="dash-card">
+            <h3>2. Rule Checker &amp; Schemes</h3>
+            <p>Review each rule beside its source quote and page, edit, approve, and publish schemes.</p>
+            <button type="button" id="adminDashSchemesBtn" class="btn btn-dark">Schemes &amp; Rule Checker (<span id="adminDashSchemeCount">0</span>)</button>
+          </div>
+          <div class="dash-card">
+            <h3>3. Applicants &amp; Review</h3>
+            <p>Click a scheme to inspect registered applicants, re-check eligibility, and approve or decline.</p>
+            <button type="button" id="adminDashApplicantsBtn" class="btn btn-mint">Open Applicants by Scheme</button>
+          </div>
+          <div class="dash-card">
+            <h3>4. Preview User Check</h3>
+            <p>Test the deterministic solver directly against currently approved schemes.</p>
+            <button type="button" id="adminDashWorkerBtn" class="btn btn-light" data-i18n="hero_check_elig">Open Eligibility Check</button>
+          </div>
+        </div>
+
+        <div class="admin-review-section" id="adminGmailSection">
+          <div class="card-header" style="margin-bottom:8px;">
+            <div>
+              <h2>Gmail Notification Sender</h2>
+              <p class="muted" id="adminGmailStatusText">Checking Admin Gmail OAuth status...</p>
+            </div>
+            <div class="role-actions">
+              <button type="button" id="adminConnectGmailBtn" class="btn btn-mint hidden">Connect Admin Gmail</button>
+              <button type="button" id="adminDisconnectGmailBtn" class="btn btn-light btn-sm hidden">Disconnect Gmail</button>
+            </div>
+          </div>
+          <div id="adminGmailRedirectHint" class="muted hidden"></div>
+          <div id="adminGmailErrorBox" class="error-box hidden" role="alert" style="margin-top:8px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKER SCREEN: ENTER DETAILS -->
+    <section id="screen-enter" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1 class="section-title" data-i18n="enter_title">Enter family member details</h1>
+            <p class="muted" data-i18n="enter_sub">Asking only for details required by currently approved schemes. Skip any detail you do not know yet.</p>
+          </div>
+        </div>
+
+        <div class="voice-box" id="workerVoiceBox">
+          <div class="voice-top">
+            <div>
+              <strong data-i18n="voice_title">Voice Input (English / తెలుగు / हिन्दी)</strong>
+              <p class="muted" style="margin:2px 0 0;" data-i18n="voice_hint">Click the microphone to speak or type your details—HaqDaar pre-fills this form for you to confirm.</p>
+            </div>
+          </div>
+          <div class="voice-text-row">
+            <input id="workerVoiceTextInput" type="text" data-i18n-placeholder="voice_text_placeholder" placeholder="Or type/paste spoken sentence (e.g. I am Asha, 20, female student, income 90000 in Telangana)" />
+            <button type="button" id="workerVoiceBtn" class="voice-mic-btn" aria-label="Start voice input" aria-pressed="false" title="Speak details">
+              <svg class="voice-icon-mic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="23"/>
+                <line x1="8" y1="23" x2="16" y2="23"/>
+              </svg>
+              <svg class="voice-icon-stop hidden" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2"/>
+              </svg>
+            </button>
+            <button type="button" id="workerVoiceTextBtn" class="btn btn-light" data-i18n="voice_text_btn">Fill Form</button>
+          </div>
+          <div id="workerVoiceStatus" class="muted hidden" style="margin-top:8px;"></div>
+        </div>
+
+        <form id="workerForm" class="worker-form">
+          <div class="field-group">
+            <label for="citizenName" data-i18n="enter_name_opt">Name (optional — display only, never stored)</label>
+            <input id="citizenName" name="citizenName" type="text" placeholder="e.g. Lakshmi Devi (optional)" autocomplete="off" />
+          </div>
+
+          <div id="dynamicFieldsContainer" class="dynamic-fields"></div>
+
+          <div class="form-actions">
+            <button type="button" id="backToHomeBtn" class="btn btn-light" data-i18n="back_home">Back to Home</button>
+            <button type="submit" class="btn btn-mint btn-lg" data-i18n="review_confirm">Review &amp; Confirm details</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- WORKER SCREEN: CONFIRM DETAILS -->
+    <section id="screen-confirm" class="screen hidden">
+      <div class="card">
+        <h1 class="section-title" data-i18n="confirm_title">Confirm details</h1>
+        <p class="muted" data-i18n="confirm_sub">Please verify these details with the family member before running the eligibility check.</p>
+        <dl id="confirmSummaryList" class="confirm-list"></dl>
+        <div class="form-actions">
+          <button type="button" id="editDetailsBtn" class="btn btn-light" data-i18n="edit_details">Edit details</button>
+          <button type="button" id="runCheckBtn" class="btn btn-mint btn-lg" data-i18n="check_eligibility">Check eligibility</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKER SCREEN: RESULTS -->
+    <section id="screen-results" class="screen hidden">
+      <div class="results-header card">
+        <div>
+          <h1 class="section-title"><span data-i18n="results_title">Eligibility Results</span> <span id="resultsPersonTag" class="person-tag"></span></h1>
+          <p class="muted">Deterministic check across <span id="resultsCount">0</span> approved schemes. Expand any proof to see the exact PDF quote and page number.</p>
+        </div>
+        <div class="results-header-actions">
+          <button type="button" id="resultsAddInfoBtn" class="btn btn-light" data-i18n="update_details">Update details</button>
+          <button type="button" id="toNextStepsBtn" class="btn btn-mint btn-lg" data-i18n="view_next_steps">View Next steps</button>
+        </div>
+      </div>
+
+      <div id="resultsList" class="results-list"></div>
+    </section>
+
+    <!-- WORKER SCREEN: NEXT STEPS -->
+    <section id="screen-next" class="screen hidden">
+      <div class="card">
+        <h1 class="section-title" data-i18n="next_steps_title">Next steps</h1>
+        <p class="muted">What to bring and where to apply based on the results above.</p>
+        <div id="nextStepsList" class="next-steps-list"></div>
+        <div class="notice-banner inline-notice">
+          <span class="notice-dot" aria-hidden="true"></span>
+          <strong data-i18n="guidance_notice">Guidance only. Confirm with the official department.</strong>
+        </div>
+        <div class="form-actions">
+          <button type="button" id="backToResultsBtn" class="btn btn-light" data-i18n="back_results">Back to Results</button>
+          <button type="button" id="startNewCheckBtn" class="btn btn-dark btn-lg" data-i18n="start_new_check">Start new check (clear details)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANAGER SCREEN: UPLOAD PDF -->
+    <section id="screen-upload" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1 class="section-title" data-i18n="upload_pdf_title">Upload Scheme PDF</h1>
+            <p class="muted">Gemini reads the PDF on the server and extracts candidate rules into a draft. Nothing goes live until you approve it.</p>
+          </div>
+          <button type="button" id="uploadToListBtn" class="btn btn-light" data-i18n="schemes_list_title">Schemes list</button>
+        </div>
+
+        <div id="geminiStatusBox" class="status-box">Checking Gemini API configuration...</div>
+
+        <form id="pdfUploadForm" class="worker-form">
+          <div class="field-group">
+            <label for="pdfFileInput">Select official scheme PDF (max 20 MB)</label>
+            <input id="pdfFileInput" name="pdf" type="file" accept=".pdf,application/pdf" required />
+          </div>
+          <div id="uploadErrorBox" class="error-box hidden" role="alert"></div>
+          <div class="form-actions">
+            <button type="button" id="uploadBackHomeBtn" class="btn btn-light" data-i18n="back_home">Back to Home</button>
+            <button type="submit" id="uploadSubmitBtn" class="btn btn-mint btn-lg" data-i18n="extract_btn">Extract rules with Gemini</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- MANAGER SCREEN: REVIEW RULES -->
+    <section id="screen-review" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1 class="section-title" data-i18n="review_title">Review Extracted Rules</h1>
+            <p class="muted" id="reviewMetaLine"></p>
+          </div>
+          <div id="reviewBadges"></div>
+        </div>
+
+        <div id="reviewErrorBox" class="error-box hidden" role="alert"></div>
+        <div id="reviewSuccessBox" class="success-box hidden"></div>
+
+        <div class="worker-form">
+          <div class="field-group">
+            <label for="reviewSchemeName">Scheme Name</label>
+            <input id="reviewSchemeName" type="text" />
+          </div>
+          <div class="field-group">
+            <label for="reviewBenefit">Benefit</label>
+            <input id="reviewBenefit" type="text" />
+          </div>
+          <div class="field-group">
+            <label for="reviewHowToApply">How to apply</label>
+            <textarea id="reviewHowToApply" rows="3"></textarea>
+          </div>
+          <div class="field-group">
+            <label for="reviewDocuments">Required documents (one per line)</label>
+            <textarea id="reviewDocuments" rows="4"></textarea>
+          </div>
+
+          <div>
+            <h2>Eligibility Rules (all required unless grouped with OR)</h2>
+            <div id="reviewRulesList" class="review-rule-list"></div>
+          </div>
+
+          <div>
+            <h2>Exclusions (if any matches, applicant is Not eligible)</h2>
+            <div id="reviewExclusionsList" class="review-rule-list"></div>
+          </div>
+
+          <details class="proof-details">
+            <summary>Advanced: Edit rules &amp; exclusions JSON directly</summary>
+            <div class="field-group" style="margin-top: 10px;">
+              <label for="reviewRulesJson">Rules JSON</label>
+              <textarea id="reviewRulesJson" rows="8" class="code-textarea"></textarea>
+            </div>
+            <div class="field-group" style="margin-top: 10px;">
+              <label for="reviewExclusionsJson">Exclusions JSON</label>
+              <textarea id="reviewExclusionsJson" rows="6" class="code-textarea"></textarea>
+            </div>
+            <button type="button" id="applyJsonBtn" class="btn btn-light" style="margin-top: 10px;">Apply JSON changes above</button>
+          </details>
+
+          <div class="form-actions">
+            <div class="role-actions">
+              <button type="button" id="reviewBackBtn" class="btn btn-light" data-i18n="schemes_list_title">Schemes list</button>
+              <button type="button" id="deleteDraftBtn" class="btn btn-danger">Delete</button>
+            </div>
+            <div class="role-actions">
+              <button type="button" id="saveDraftBtn" class="btn btn-light">Save draft</button>
+              <button type="button" id="goToApproveBtn" class="btn btn-mint btn-lg">Continue to Approve</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANAGER SCREEN: APPROVE -->
+    <section id="screen-approve" class="screen hidden">
+      <div class="card">
+        <h1 class="section-title" data-i18n="approve_title">Approve Scheme Rules</h1>
+        <p class="muted">A human must verify these extracted rules and quotes before Frontline Workers can use them.</p>
+
+        <div id="approveSummary" class="approve-summary"></div>
+
+        <label class="checkbox-row">
+          <input id="approveConfirmCheckbox" type="checkbox" />
+          <span>I have verified these rules, exclusions, quotes, and page numbers against the source PDF and approve them for frontline use.</span>
+        </label>
+
+        <div id="approveErrorBox" class="error-box hidden" role="alert"></div>
+
+        <div class="form-actions">
+          <button type="button" id="approveBackReviewBtn" class="btn btn-light">Back to Review</button>
+          <button type="button" id="confirmApproveBtn" class="btn btn-mint btn-lg">Approve &amp; Publish Scheme</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANAGER SCREEN: SCHEMES LIST -->
+    <section id="screen-schemes" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h1 class="section-title" data-i18n="schemes_list_title">Schemes List</h1>
+            <p class="muted">Only <strong>Approved</strong> schemes are used in Frontline Worker checks.</p>
+          </div>
+          <div class="role-actions">
+            <button type="button" id="schemesBackHomeBtn" class="btn btn-light" data-i18n="nav_home">Home</button>
+            <button type="button" id="schemesUploadBtn" class="btn btn-mint" data-i18n="nav_upload_pdf">Upload PDF</button>
+          </div>
+        </div>
+
+        <div class="live-fetch-box">
+          <div class="live-fetch-row">
+            <div class="field-group" style="flex:1;min-width:220px;">
+              <label for="liveFetchCategory">Fetch Real-Time Indian Schemes (Official .gov.in Search)</label>
+              <select id="liveFetchCategory">
+                <option value="All Indian Welfare Categories (Education, Health, Women, Youth, Housing, Employment, Seniors)">All Citizen Categories</option>
+                <option value="Education, Merit & Post-Matric Scholarships in India">Education &amp; Scholarships</option>
+                <option value="Healthcare, Maternity & Medical Insurance Schemes in India">Healthcare &amp; Maternity</option>
+                <option value="Women Empowerment, Girl Child & Self Help Group Schemes in India">Women &amp; Child</option>
+                <option value="Youth Employment, Skill Development, MSME & Self-Employment Schemes in India">Employment, Skills &amp; MSME</option>
+                <option value="Housing, Sanitation, Clean Cooking & Drinking Water Welfare Schemes in India">Housing &amp; Utilities</option>
+                <option value="Senior Citizen Pension, Widow Welfare & Disability Support Schemes in India">Pensions &amp; Disability</option>
+                <option value="Farmer Support, Crop Insurance & Food Security Schemes in India">Farmers &amp; Food Security</option>
+              </select>
+            </div>
+            <button type="button" id="fetchLiveSchemesBtn" class="btn btn-dark">Fetch 8 Live Schemes</button>
+          </div>
+          <div id="liveFetchStatus" class="muted" style="margin-top:8px;">Fetched schemes enter as <strong>Draft</strong> so an admin can review and approve them before use.</div>
+          <div id="liveFetchErrorBox" class="error-box hidden" role="alert" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="schemes-toolbar">
+          <div class="role-actions">
+            <button type="button" class="auth-tab active" data-scheme-filter="all">All (<span id="filterCountAll">0</span>)</button>
+            <button type="button" class="auth-tab" data-scheme-filter="approved">Approved (<span id="filterCountApproved">0</span>)</button>
+            <button type="button" class="auth-tab" data-scheme-filter="draft">Drafts (<span id="filterCountDraft">0</span>)</button>
+          </div>
+          <div class="role-actions" style="flex:1;justify-content:flex-end;">
+            <input id="schemesSearchInput" type="search" placeholder="Search scheme name..." style="max-width:260px;" />
+            <button type="button" id="approveAllDraftsBtn" class="btn btn-mint btn-sm hidden">Approve All Drafts</button>
+          </div>
+        </div>
+
+        <div id="schemesListContainer" class="scheme-summary-list"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN SCREEN: APPLICANTS FOR A SCHEME -->
+    <section id="screen-scheme-applicants" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill role-pill-warm">Admin Review • Registered Applicants</div>
+            <h1 class="section-title" id="schemeApplicantsTitle" data-i18n="admin_applicants_title">Scheme Applicants</h1>
+            <p class="muted" id="schemeApplicantsSummary"></p>
+          </div>
+          <button type="button" id="applicantsBackSchemesBtn" class="btn btn-light" data-i18n="schemes_list_title">Schemes List</button>
+        </div>
+
+        <div id="schemeApplicantsList" class="results-list"></div>
+      </div>
+    </section>
+
+    <!-- ADMIN SCREEN: APPLICATION REVIEW & DECISION -->
+    <section id="screen-admin-review-app" class="screen hidden">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="role-pill role-pill-warm">Admin Review • HaqDaar pre-check</div>
+            <h1 class="section-title" id="adminReviewAppTitle">Application Review</h1>
+            <p class="muted" id="adminReviewAppSubtitle"></p>
+          </div>
+          <div class="role-actions">
+            <span id="adminReviewStatusBadge" class="status-badge status-need-more-info">Pending</span>
+            <button type="button" id="adminReviewBackBtn" class="btn btn-light">Back to Applicants</button>
+          </div>
+        </div>
+
+        <div class="status-box">
+          The solver recommends; the admin makes the <strong>HaqDaar pre-check</strong> decision. Gemini never decides eligibility.
+        </div>
+
+        <div id="adminReviewErrorBox" class="error-box hidden" role="alert"></div>
+        <div id="adminReviewSuccessBox" class="success-box hidden"></div>
+
+        <div class="admin-review-section">
+          <h2>1. Applicant Profile (Demo Data)</h2>
+          <dl id="adminReviewProfileList" class="confirm-list"></dl>
+        </div>
+
+        <div class="admin-review-section">
+          <h2>2. Submitted Documents Checklist</h2>
+          <div id="adminReviewDocsList" class="doc-checklist"></div>
+        </div>
+
+        <div class="admin-review-section">
+          <div class="card-header" style="margin-bottom: 10px;">
+            <div>
+              <h2>3. Deterministic Eligibility Check</h2>
+              <p class="muted" id="adminRecheckSummary"></p>
+            </div>
+            <button type="button" id="adminRecheckBtn" class="btn btn-dark" data-i18n="recheck_btn">Re-check eligibility</button>
+          </div>
+          <div id="adminRecheckProofContainer"></div>
+        </div>
+
+        <div class="admin-review-section">
+          <h2>4. HaqDaar Pre-Check Decision</h2>
+          <div class="field-group">
+            <label for="adminDecisionReason">Decision Reason (required when declining)</label>
+            <textarea id="adminDecisionReason" rows="3" placeholder="Explain approval note or why the application is declined..."></textarea>
+          </div>
+
+          <div class="field-group" style="margin-top: 12px;">
+            <label>Missing Documents (select any missing documents when declining)</label>
+            <div id="adminMissingDocsChecklist" class="doc-checklist"></div>
+          </div>
+
+          <div class="form-actions" id="adminDecisionActionRow">
+            <button type="button" id="decisionDeclineBtn" class="btn btn-danger btn-lg" data-i18n="decision_decline">Decline Application</button>
+            <button type="button" id="decisionApproveBtn" class="btn btn-mint btn-lg" data-i18n="decision_approve">Approve (HaqDaar Pre-Check)</button>
+          </div>
+
+          <div id="adminDecisionConfirmBox" class="decision-confirm-box hidden">
+            <h3>Confirm Decision Before Sending</h3>
+            <p id="adminDecisionConfirmSummary"></p>
+            <div class="role-actions">
+              <button type="button" id="adminDecisionCancelConfirmBtn" class="btn btn-light">Cancel</button>
+              <button type="button" id="adminDecisionSendBtn" class="btn btn-dark" data-i18n="confirm_decision_btn">Confirm &amp; Save Decision</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-review-section" id="adminEmailStatusSection">
+          <h2>5. Email Notification (Gmail API)</h2>
+          <div id="adminEmailStatusBox" class="status-box">Not sent yet.</div>
+          <div id="adminEmailRetryRow" class="live-fetch-row hidden" style="margin-top:10px;">
+            <div class="field-group" style="flex:1;min-width:220px;">
+              <label for="adminRetryEmailInput">Applicant Gmail / Email Address</label>
+              <input id="adminRetryEmailInput" type="email" placeholder="applicant@gmail.com" />
+            </div>
+            <button type="button" id="adminRetryEmailBtn" class="btn btn-mint">Retry Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" data-i18n="footer_text">
+      HaqDaar — Guidance only. Confirm with the official department. Citizen details are never saved.
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
