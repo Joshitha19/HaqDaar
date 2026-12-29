@@ -4,6 +4,9 @@
   "private": true,
   "description": "HaqDaar - Know your schemes. See the proof.",
   "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "tsx src/server.ts",
     "build": "tsc -p tsconfig.build.json",

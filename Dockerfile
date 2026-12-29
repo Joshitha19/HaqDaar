@@ -8,6 +8,7 @@ RUN npm ci
 COPY tsconfig.json tsconfig.build.json ./
 COPY src ./src
 COPY public ./public
+COPY seed ./seed
 
 RUN npm run build && npm prune --omit=dev
 

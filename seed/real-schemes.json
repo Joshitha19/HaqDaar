@@ -1,0 +1,3336 @@
+[
+  {
+    "id": "pdf-innovation_in_science_pursuit_fo-3c35b02b",
+    "schemeName": "Innovation in Science Pursuit for Inspired Research – Scholarship for Higher Education (INSPIRE-SHE)",
+    "benefit": "₹60,000 per year (₹5,000/month) plus ₹20,000/year mentorship grant in 3rd and 4th years for natural and basic science students.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant should be pursuing a natural or basic science course in a recognised college, university or academic institution in India.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Age",
+        "operator": ">=",
+        "value": 17,
+        "unit": "years",
+        "sourceQuote": "The applicant should be between 17 and 22 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum Age",
+        "operator": "<=",
+        "value": 22,
+        "unit": "years",
+        "sourceQuote": "The applicant should be between 17 and 22 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be in top 1% of Class 12th Board or hold eligible JEE/NEET rank and pursue B.Sc., B.S., or Integrated M.Sc./M.S. in basic/natural sciences.",
+        "sourceQuote": "INSPIRE-Scholarship for Higher Education (INSPIRE-SHE) is offered to pursue undergraduate (UG) studies and continue up to postgraduate (PG) studies, based on Class 12th standard examination results (top 1%) of respective Boards or within eligible rank in chosen few competitive examinations such as JEE (main), JEE (advanced), NEET (AIPMT), KVPY and securing admission in science stream",
+        "pageNumber": 2
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Students who passed Class 12th outside the notified eligible batch year are not considered.",
+        "sourceQuote": "The applicant should have passed class 12th in 2025. Students who passed in any other year are not considered.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Class XII Mark Sheet",
+      "Class X Mark Sheet (Date of Birth Proof)"
+    ],
+    "howToApply": "Register on the official INSPIRE portal (online-inspire.gov.in), download the Endorsement Form signed by your institution head, and upload all required documents online.",
+    "sourceFile": "https://www.online-inspire.gov.in",
+    "approved": true,
+    "isSample": false
+  },
+  {
+    "id": "pdf-national_means_cum_merit_scholar-9040135e",
+    "schemeName": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "benefit": "₹12,000 per annum (₹1,000 per month) from Class IX to Class XII for meritorious students from economically weaker sections.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "For Fresh Applications: The applicant must be a student.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Parental Annual Income",
+        "operator": "<=",
+        "value": 350000,
+        "unit": "INR",
+        "sourceQuote": "Students whose parental income from all sources is not more than ₹3,50,000/- per annum are eligible to avail the",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must study in a Government, Government-aided, or local body school and qualify the State NMMSS MAT/SAT exam (min 55% in Class VII, 50% for SC/ST).",
+        "sourceQuote": "The students should score minimum of 55 % marks or equivalent grade in class VII examination for appearing in selection test conducted during class. VIII for award of scholarship (relaxable by 50% for SC/ST students). The student should be studying as regular student in Government, Government- aided and local body schools.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Students pursuing diploma or certificate courses, or studying in non-eligible schools (like KVs, JNVs, or private unaided schools), are excluded.",
+        "sourceQuote": "No Scholarship at this stage is payable for studying diploma/certificate level courses;.",
+        "pageNumber": 2
+      }
+    ],
+    "documents": [
+      "Class VII and VIII Mark Sheets",
+      "Parental Income Certificate",
+      "Caste Certificate (if applicable)"
+    ],
+    "howToApply": "Qualify the State/UT NMMSS selection test in Class VIII, then register and submit your application on the National Scholarship Portal (scholarships.gov.in).",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nmmss",
+    "approved": true,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pm_yasasvi_top_class_college_edu-5453c870",
+    "schemeName": "PM-YASASVI: Top Class College Education for OBC, EBC and DNT Students",
+    "benefit": "Covers full tuition fees (up to ₹2 lakh/yr in private colleges), ₹3,000/month living allowance, ₹5,000/yr books, and laptop aid.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The Scheme will cover OBC/EBC/DNT students for pursuing studies beyond Class XII.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "category",
+        "label": "Social Category",
+        "operator": "in",
+        "value": [
+          "obc",
+          "ebc",
+          "dnt"
+        ],
+        "unit": null,
+        "sourceQuote": "Those OBC/EBC/DNT students having total annual family income from all sources up to ₹2.50 lakhs and have secured admission in a full-time prescribed course in any of the notified institutions according to the general selection criteria prescribed by the concerned institution, will be eligible for a scholarship under the Scheme to the extent of the number of scholarships (slots) allocated to the institution for the course.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Family Income",
+        "operator": "<=",
+        "value": 250000,
+        "unit": "INR",
+        "sourceQuote": "Those OBC/EBC/DNT students having total annual family income from all sources up to ₹2.50 lakhs and have secured admission in a full-time prescribed course in any of the notified institutions according to the general selection criteria prescribed by the concerned institution, will be eligible for a scholarship under the Scheme to the extent of the number of scholarships (slots) allocated to the institution for the course.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must have secured admission in a full-time course at a Ministry-notified Top Class college/institute (e.g., IIT, IIM, AIIMS, NIT, NLU).",
+        "sourceQuote": "The Scheme will operate in all the institutions notified by the Ministry of Social Justice and Empowerment for every financial year 2021-22 onwards.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Scholarship benefit is not provided to more than two siblings in a single family.",
+        "sourceQuote": "The benefit of the Scheme will not be provided to more than 2 siblings in a family.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Scholarship is terminated if the student fails to get promoted to the next semester or class.",
+        "sourceQuote": "The scholarship will be terminated if the student fails to get promoted to the next semester/class.",
+        "pageNumber": 2
+      }
+    ],
+    "documents": [
+      "Caste or Community Certificate",
+      "Valid Income Certificate",
+      "Admission Rank Proof and Fee Receipt",
+      "Educational Mark Sheets"
+    ],
+    "howToApply": "Apply online through the National Scholarship Portal (scholarships.gov.in) after admission to a notified institution and renew every academic year.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pm-yasasvitcceobcebcdnts",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-aicte_saksham_scholarship_scheme-7ec74fd0",
+    "schemeName": "AICTE - Saksham Scholarship Scheme for Specially-Abled Student (Degree)",
+    "benefit": "₹50,000 per annum for up to 4 years towards tuition fees, computer, books, stationery, and equipment for specially-abled students.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The candidate should be admitted to the First year of the Degree level course OR the Second year of the Degree level course through lateral entry in any of the AICTE-approved institutions of the respective year.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "has_disability",
+        "label": "Disability Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "Differently-abled Students having equal or more than 40% disability.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Family Income",
+        "operator": "<=",
+        "value": 800000,
+        "unit": "INR",
+        "sourceQuote": "Family income from all sources should not be more than Rs. 8 lakh per annum during the current financial year.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must have at least 40% disability (with UDID consent on NSP) and 1st year or 2nd year lateral-entry admission in an AICTE-approved degree institution.",
+        "sourceQuote": "Differently-abled Students having equal or more than 40% disability.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Renewal requires passing marks and promotion to the next academic year certified by the institution head.",
+        "sourceQuote": "The scholarship will be renewed for the next year of study on receipt of renewal through National Scholarship Portal by submitting a passing certificate/ mark sheet along with letter from the Head of the Institution on the online portal.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Class 10th and 12th Mark Sheets",
+      "Disability Certificate (minimum 40%)",
+      "Annual Family Income Certificate",
+      "Study or Bonafide Certificate"
+    ],
+    "howToApply": "Provide UDID consent on the UDID portal, generate an OTR ID on the National Scholarship Portal (scholarships.gov.in), and submit the online form with documents.",
+    "sourceFile": "https://scholarships.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-aicte_pragati_scholarship_scheme-e6898100",
+    "schemeName": "AICTE - Pragati Scholarship Scheme for Girl Students (Technical Degree)",
+    "benefit": "₹50,000 per annum as a lump sum towards college fees, computer, books, and equipment for up to 4 years of technical degree study.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The girl candidate should be admitted to First year of Degree level course. OR. Second year of Degree level course through lateral entry in any of the AICTE approved Institution of respective year.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The girl candidate should be admitted to First year of Degree level course. OR. Second year of Degree level course through lateral entry in any of the AICTE approved Institution of respective year.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Family Income",
+        "operator": "<=",
+        "value": 800000,
+        "unit": "INR",
+        "sourceQuote": "Family income from all sources should not be more than Rs. 8 lakh per annum during the current financial year.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be admitted in 1st year (or 2nd year lateral entry) of an AICTE-approved degree course; maximum two girl children per family.",
+        "sourceQuote": "Maximum two girl child per family are eligible.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Students already receiving any Central, State, or AICTE-sponsored scholarship are not eligible.",
+        "sourceQuote": "Students who are already in receipt of any of the scholarships (Central Govt. / State Govt. / AICTE. Sponsored), are not eligible to apply for PRAGATI Scholarship.",
+        "pageNumber": 2
+      }
+    ],
+    "documents": [
+      "Class 10th and 12th Certificates",
+      "Annual Family Income Certificate",
+      "Study or Bonafide Certificate",
+      "Bank Passbook"
+    ],
+    "howToApply": "Register on the National Scholarship Portal (scholarships.gov.in), fill in the online application under AICTE schemes, and upload required documents before the deadline.",
+    "sourceFile": "https://scholarships.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_uchchatar_shiksha-7a8a5c1d",
+    "schemeName": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University Students",
+    "benefit": "₹12,000 per annum for graduation (first 3 years) and ₹20,000 per annum for post-graduation and 4th/5th year of professional courses.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "is_student",
+        "label": "Student Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant must be pursuing regular degree courses.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Household Income",
+        "operator": "<=",
+        "value": 450000,
+        "unit": "INR",
+        "sourceQuote": "The gross parental/ family income of the applicant should not exceed ₹4,50,000/- per annum.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be above the 80th percentile in Class 12th board exam and enrolled in a regular degree course at a recognized institution.",
+        "sourceQuote": "The applicant must be above the 80th percentile of successful candidates in the relevant stream from the respective Board of Examination in Class 12th of 10+2 pattern or equivalent.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Student must have an Aadhaar-seeded bank account opened in their own name for DBT disbursement.",
+        "sourceQuote": "The students are required to have Aadhaar seeded bank accounts opened in their name.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Students pursuing correspondence, distance mode, or diploma courses are not eligible.",
+        "sourceQuote": "Students who are pursuing correspondence or distance mode or pursuing Diploma courses are not eligible.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Students already availing any other scholarship, fee waiver, or reimbursement scheme are not eligible.",
+        "sourceQuote": "Students who are already availing the benefit from any other scholarship schemes including State-run scholarship schemes/ fee waiver & reimbursement schemes are not eligible.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Class 12th Mark Sheet",
+      "Family Income Certificate",
+      "Caste or Category Certificate (if applicable)"
+    ],
+    "howToApply": "Complete One Time Registration (OTR) on the National Scholarship Portal (scholarships.gov.in) and submit the online application with documents for institute and state verification.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/csss-cus",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_kisan_maandhan_yo-ab084426",
+    "schemeName": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "benefit": "Provides an assured minimum pension of Rs. 3,000 per month from age 60 to small and marginal farmers.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "occupation",
+        "label": "Small or marginal farmer",
+        "operator": "in",
+        "value": [
+          "farmer"
+        ],
+        "unit": null,
+        "sourceQuote": "All Small and Marginal Farmers having cultivable landholding up to 2 hectares falling in the age group of 18 to 40 years, whose names appear in the land records.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Entry age minimum 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Small and marginal farmers aged between 18 and 40 years with cultivable landholding up to 2 hectares are eligible to enroll in the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Entry age maximum 40 years",
+        "operator": "<=",
+        "value": 40,
+        "unit": "years",
+        "sourceQuote": "Small and marginal farmers aged between 18 and 40 years with cultivable landholding up to 2 hectares are eligible to enroll in the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "land_acres",
+        "label": "Owns cultivable land",
+        "operator": ">=",
+        "value": 0.01,
+        "unit": "acres",
+        "sourceQuote": "Does any person/farmer who is not having land holding in his name is eligible to get benefit under the scheme? No. Land holding is the criteria to be eligible.",
+        "pageNumber": 3
+      },
+      {
+        "kind": "condition",
+        "field": "land_acres",
+        "label": "Cultivable landholding up to 2 hectares (4.94 acres)",
+        "operator": "<=",
+        "value": 4.94,
+        "unit": "acres",
+        "sourceQuote": "The applicant should have cultivable landholding up to 2 hectares as per State or Union Territory land records.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Farmer's name must appear in State/UT land records as on 01.08.2019 and subscriber must pay age-based monthly contributions (Rs. 55 to Rs. 200) until age 60.",
+        "sourceQuote": "The applicant's name should appear in land records as on 01.08.2019. Farmers aged between 18 and 40 years need to contribute between Rs. 55 to Rs. 200 per month until they turn 60.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Excludes farmers covered under NPS, ESIC, EPFO, PM-SYM, or NPS-Traders, as well as institutional landholders and constitutional post holders.",
+        "sourceQuote": "SMFs covered under any other statuary social security schemes such as National Pension Scheme (NPS), Employees' State Insurance Corporation scheme, Employees' Fund Organization Scheme etc. Farmers who have opted for Pradhan Mantri Shram Yogi Maandhan Yojana and Pradhan Mantri Vyapari Maandhan... All Institutional Landholders. Former and present holders of constitutional posts.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank Passbook or Cheque Leaf",
+      "Landholding records (RoR/Khata)",
+      "PM-KISAN details (if enrolled)"
+    ],
+    "howToApply": "Visit your nearest Common Service Centre (CSC) with Aadhaar and bank passbook for biometric enrolment, or self-register online at pmkmy.gov.in.",
+    "sourceFile": "https://pmkmy.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-antyodaya_anna_yojana_aay-5d548221",
+    "schemeName": "Antyodaya Anna Yojana (AAY)",
+    "benefit": "Entitles poorest-of-the-poor households to 35 kg of free foodgrains per family per month under NFSA and PMGKAY.",
+    "rules": [
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "has_antyodaya_card",
+            "label": "Holds Antyodaya (AAY) card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "The existing Antyodaya Anna Yojana (AAY) households, which constitute the poorest of the poor, receives 35 kgs of foodgrains per household per month.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "label": "Below Poverty Line (BPL) household",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "AAY involved identification of poorest of the poor families from amongst the number of BPL families covered under TPDS within the States.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "The Central Government is providing food grains free of cost to Antyodaya Anna Yojana (AAY) households (@35 Kg of food grains per family per month).",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Household must be identified by the State/UT under AAY criteria such as landless agricultural labourers, primitive tribal households, or households headed by widows, terminally ill/disabled persons, or senior citizens (60+) with no assured subsistence.",
+        "sourceQuote": "Landless agriculture labourers, marginal farmers, rural artisans/craftsmen... Households headed by widows or terminally ill persons/disabled persons/ persons aged 60 years or more with no assured means of subsistence or societal support. All primitive tribal households.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Households outside State/UT-notified BPL/AAY identification ceilings and criteria are not eligible for AAY ration entitlements.",
+        "sourceQuote": "Within the coverage under TPDS determined for each State, the work of identification of eligible households is to be done by States/UTs.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Antyodaya (AAY) Ration Card or BPL Certificate",
+      "Aadhaar Card of family members",
+      "Address proof",
+      "Income or vulnerability certificate"
+    ],
+    "howToApply": "Eligible BPL or vulnerable households are identified by State/UT Food and Civil Supplies departments; apply at your local Food Supply office or CSC for an AAY Ration Card and collect rations at any Fair Price Shop.",
+    "sourceFile": "https://dfpd.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_suraksha_bima_yoj-32dfec90",
+    "schemeName": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+    "benefit": "Offers Rs. 2 lakh accidental death and full disability cover (Rs. 1 lakh partial) for Rs. 20 annual premium.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Individuals aged between 18 years (completed) and 70 years (age nearer birthday) are eligible for this scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum age 70 years",
+        "operator": "<=",
+        "value": 70,
+        "unit": "years",
+        "sourceQuote": "Individuals aged between 18 years (completed) and 70 years (age nearer birthday) are eligible for this scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must have an Aadhaar-linked individual savings bank or post office account and authorize Rs. 20 annual auto-debit.",
+        "sourceQuote": "Do you have an Aadhaar linked Bank/Post office savings account? The premium will be deducted from the account holder's bank / Post office account through auto debit facility.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Institutional account holders are excluded and individuals can be covered under only one savings bank or post office account.",
+        "sourceQuote": "All bank account holders other than institutional account holders are eligible for subscribing to PMSBY scheme. In case a member is covered through more than one account, insurance cover will be restricted to one bank/ Post office account only.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Bank or Post Office Savings Account Passbook",
+      "Consent-cum-Declaration Form",
+      "Nominee details"
+    ],
+    "howToApply": "Visit your bank branch or Business Correspondent, or use net banking to submit the PMSBY Consent-cum-Declaration Form for Rs. 20 annual auto-debit.",
+    "sourceFile": "https://www.jansuraksha.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_jeevan_jyoti_bima-71fa69db",
+    "schemeName": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "benefit": "Provides Rs. 2 lakh annual renewable term life insurance covering death due to any cause at Rs. 436 per year.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "All savings bank account holders in the age 18 to 50 years in participating banks will be entitled to join.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum entry age 50 years",
+        "operator": "<=",
+        "value": 50,
+        "unit": "years",
+        "sourceQuote": "The age of the applicant must be between 18 to 50 Years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must hold an individual savings bank or post office account and give consent for annual auto-debit of Rs. 436 premium.",
+        "sourceQuote": "The applicant must hold an individual bank / post office account. Premium payable is Rs. 436/- per annum per subscriber, to be auto debited from the subscriber's bank/post office account.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Enrolment is restricted to one savings bank or post office account per person; duplicate enrolments do not increase cover and extra premiums are forfeited.",
+        "sourceQuote": "In case of multiple bank accounts held by an individual in one or different banks, the person would be eligible to join the scheme through one saving bank account only.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Bank or Post Office Passbook",
+      "Consent-cum-Declaration Form",
+      "Nominee details"
+    ],
+    "howToApply": "Submit the signed Consent-cum-Declaration Form at your bank branch, post office, or via internet/mobile banking to enable annual auto-debit of Rs. 436.",
+    "sourceFile": "https://www.jansuraksha.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_jan_dhan_yojana_p-8c819b1f",
+    "schemeName": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "benefit": "Offers a zero-balance savings account with a RuPay debit card, Rs. 2 lakh accident cover, and up to Rs. 10,000 overdraft.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 10 years",
+        "operator": ">=",
+        "value": 10,
+        "unit": "years",
+        "sourceQuote": "Any individual above the age of 10 years can open BSBD Account.",
+        "pageNumber": 4
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be an Indian citizen without another basic savings bank deposit account; overdraft facility up to Rs. 10,000 is available for ages 18 to 65 after satisfactory account operation.",
+        "sourceQuote": "Under the scheme, a basic savings bank deposit (BSBD) account can be opened in any bank branch or Business Correspondent (Bank Mitra) outlet, by persons not having any other account. Age limit for availing OD facility to be revised from 18-60 years to 18-65 years.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Individuals already holding a Basic Savings Bank Deposit Account in the bank cannot open a second BSBD account.",
+        "sourceQuote": "a basic savings bank deposit (BSBD) account can be opened in any bank branch or Business Correspondent (Bank Mitra) outlet, by persons not having any other account.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Voter ID / PAN / Ration Card",
+      "Permanent address proof",
+      "Passport-size photograph",
+      "PMJDY Account opening form"
+    ],
+    "howToApply": "Visit any participating bank branch or Bank Mitra (Business Correspondent) outlet with your Aadhaar and KYC documents to fill and submit the PMJDY account opening form.",
+    "sourceFile": "https://pmjdy.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-soil_health_card_shc_scheme-f0c69ab4",
+    "schemeName": "Soil Health Card (SHC) Scheme",
+    "benefit": "Provides free soil testing across 12 nutrient parameters and crop-wise fertilizer recommendations every 3 years.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "occupation",
+        "label": "Farmer occupation",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_labour"
+        ],
+        "unit": null,
+        "sourceQuote": "SHC will be provided to all farmers in the country at an interval of 3 years to enable the farmers to apply recommended doses of nutrients based on soil test values.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Requires agricultural plot details for soil sample collection and registration by State Agriculture Department or village soil testing lab.",
+        "sourceQuote": "SHC is a printed report which contains nutrient status of soil with respect to 12 nutrients of farm holdings.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "Landholding details (Survey/Khasra number)",
+      "Farmer contact details for SMS alert"
+    ],
+    "howToApply": "Soil samples are collected by State Agriculture Department staff or village soil testing labs; farmers can track samples and download cards at soilhealth.dac.gov.in.",
+    "sourceFile": "https://soilhealth.dac.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-kisan_credit_card_kcc-0f5116df",
+    "schemeName": "Kisan Credit Card (KCC)",
+    "benefit": "Provides timely crop and farm credit up to Rs. 3 lakh at an effective 4% annual interest rate on prompt repayment.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "occupation",
+        "label": "Farmer, tenant cultivator, or sharecropper",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_labour"
+        ],
+        "unit": null,
+        "sourceQuote": "The following shall be eligible to avail credit for working capital requirements for cultivation of crops: (1) Farmers (individual / joint borrowers), who are owner cultivators. (2) Tenant farmers, oral lessees and sharecroppers. (3) Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) of farmers / cultivators.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Bank determines credit limit based on cropping pattern, cultivated acreage, Scale of Finance, and borrower KYC/repayment track record.",
+        "sourceQuote": "Loan Amount Eligibility: Based on finance considering Cropping Pattern, Acreage, and Scale of Finance (SOF).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card or Voter ID",
+      "Land ownership or tenancy/cultivation proof",
+      "Passport-size photographs",
+      "Filled KCC application form"
+    ],
+    "howToApply": "Apply online via the JanSamarth portal (jansamarth.in) or submit the KCC application form with land and KYC documents at any Commercial, RRB, or Cooperative Bank branch.",
+    "sourceFile": "https://www.jansamarth.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_fasal_bima_yojana-db0fed2c",
+    "schemeName": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "benefit": "Offers affordable crop insurance covering yield losses from natural calamities, pests, and diseases across notified crops.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "occupation",
+        "label": "Cultivator, tenant farmer, or sharecropper",
+        "operator": "in",
+        "value": [
+          "farmer",
+          "agricultural_labour"
+        ],
+        "unit": null,
+        "sourceQuote": "All farmers, including tenant farmers and sharecroppers growing notified crops in notified areas.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must cultivate a notified crop in a notified area with land ownership or tenancy/sharecropping proof and apply before the seasonal cutoff date.",
+        "sourceQuote": "Farmers must possess a valid and authenticated land ownership certificate or a valid land tenure agreement. The farmer must apply for insurance coverage within the prescribed time frame.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Farmers who have already received compensation for the same crop loss from any other medium or source are excluded.",
+        "sourceQuote": "Farmers must not have received compensation for the same crop loss from any other medium or source.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Land ownership record (RoR) or lease agreement",
+      "Sowing declaration certificate",
+      "Bank passbook"
+    ],
+    "howToApply": "Apply online through the Farmer Corner on pmfby.gov.in, or enroll through your lending bank branch, PACS, or nearest CSC before the seasonal cutoff date.",
+    "sourceFile": "https://pmfby.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_kisan_samman_nidh-70a4ffda",
+    "schemeName": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "benefit": "Provides Rs. 6,000 per year in three equal Rs. 2,000 installments directly to eligible landholding farmer families.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "occupation",
+        "label": "Farmer occupation",
+        "operator": "in",
+        "value": [
+          "farmer"
+        ],
+        "unit": null,
+        "sourceQuote": "All landholding farmers' families, which have cultivable landholding in their names are eligible to get benefit under the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "land_acres",
+        "label": "Owns cultivable land",
+        "operator": ">=",
+        "value": 0.01,
+        "unit": "acres",
+        "sourceQuote": "A landholder farmer's family is defined as a family comprising of husband, wife and minor children who owns cultivable land as per land records of the concerned State/UT.",
+        "pageNumber": 2
+      },
+      {
+        "kind": "manual_check",
+        "description": "Cultivable land must appear in State/UT land records in the farmer family's name with an Aadhaar-linked bank account for DBT.",
+        "sourceQuote": "The existing land-ownership system will be used for identification of beneficiaries for calculation of benefit.",
+        "pageNumber": 2
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income tax payer exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "All Persons who paid Income Tax in last assessment year.",
+        "pageNumber": 3
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Government officer/employee exclusion (except MTS/Class IV)",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "All serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies (Excluding Multi Tasking Staff /Class IV/Group D employees).",
+        "pageNumber": 3
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_pensioner",
+        "label": "Pensioner with monthly pension >= Rs. 10,000 exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "All superannuated/retired pensioners whose monthly pension is Rs.10,000/- or more (Excluding Multi Tasking Staff / Class IV / Group D employees).",
+        "pageNumber": 3
+      },
+      {
+        "kind": "manual_check",
+        "description": "Excludes institutional landholders, constitutional post holders, MPs/MLAs/Mayors/District Panchayat Chairpersons, registered practicing professionals (Doctors, Engineers, Lawyers, CAs, Architects), and NRIs; Multi-Tasking Staff/Group D employees and pensioners below Rs. 10,000/month are exempt from exclusion.",
+        "sourceQuote": "All Institutional Land holders; Former and present holders of constitutional posts; Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.",
+        "pageNumber": 3
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Landholding papers (Khata/Khasra/RoR)",
+      "Savings Bank Account passbook",
+      "Self-declaration form"
+    ],
+    "howToApply": "Register online via the Farmers Corner on pmkisan.gov.in or visit your nearest Common Service Centre (CSC) or local revenue officer with land records and Aadhaar.",
+    "sourceFile": "https://pmkisan.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-niramaya_health_insurance_scheme-13495466",
+    "schemeName": "Niramaya Health Insurance Scheme",
+    "benefit": "Health insurance cover up to Rs. 1,00,000 per year for persons with developmental disabilities under the National Trust Act.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "has_disability",
+        "label": "Person with Disability",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "All PwDs who have at least one of the disabilities under the National Trust Act, 1999 with valid disability certificate are eligible to apply for the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must have Autism, Cerebral Palsy, Mental Retardation, or Multiple Disabilities with a valid Disability Certificate or UDID card.",
+        "sourceQuote": "The objective of the scheme is to provide affordable Health Insurance to persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Individuals without at least one of the four specified disabilities under the National Trust Act, 1999 are not covered.",
+        "sourceQuote": "All the disabled persons who have at least one of the disabilities under the National Trust Act, 1999 with valid disability certificates.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Disability Certificate or UDID Card",
+      "BPL or Income Certificate",
+      "Age Proof",
+      "Address Proof",
+      "Bank Account Details"
+    ],
+    "howToApply": "Apply online via the National Trust portal (thenationaltrust.gov.in) or submit the enrolment form with documents to the nearest Registered Organisation (RO).",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nhis",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-national_family_benefit_scheme_n-a00751fd",
+    "schemeName": "National Family Benefit Scheme (NFBS)",
+    "benefit": "One-time lump sum financial assistance of Rs. 20,000 to BPL families on the death of the primary breadwinner.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "has_bpl_card",
+        "label": "Below Poverty Line (BPL) Family",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The family of the deceased should be living Below the Poverty Line (BPL).",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be the surviving head of a bereaved BPL household that has lost its primary breadwinner (including homemakers).",
+        "sourceQuote": "In this scheme, financial assistance is provided to the bereaved households in case of the death of the primary breadwinner irrespective of the cause of death.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "The deceased primary breadwinner must have been between 18 and 60 years of age at the time of death.",
+        "sourceQuote": "At the time of death, the deceased should have been between 18 and 60 years old.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Death Certificate of Primary Breadwinner",
+      "BPL Card or Ration Card",
+      "Age Proof of Deceased",
+      "Aadhaar Card of Applicant",
+      "Bank Account Passbook"
+    ],
+    "howToApply": "Apply online via the UMANG portal or state social welfare portal, or submit the form offline at your Block, Tehsil, or District Social Welfare office.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nfbs",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-national_pension_scheme_for_trad-4d3b0f67",
+    "schemeName": "National Pension Scheme for Traders And Self Employed Persons (NPS-Traders)",
+    "benefit": "Assured minimum monthly pension of Rs. 3,000 after age 60 for small traders, shopkeepers, and self-employed persons.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Entry Age",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "The applicant must be between 18 and 40 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum Entry Age",
+        "operator": "<=",
+        "value": 40,
+        "unit": "years",
+        "sourceQuote": "The applicant must be between 18 and 40 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a small shopkeeper, retail trader, or self-employed person with annual turnover not exceeding Rs. 1.5 crore and a savings bank account.",
+        "sourceQuote": "The applicant must be a Laghu Vyapari, self-employed person, shop owner, retail trader, rice mill owner, oil mill owner, workshop owner, commission agent, real estate broker, small hotel owner, or restaurant owner. The applicant must have an annual turnover that does not exceed ₹1,50,00,000/-.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income Tax Assessee Exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant must not be an income-tax payer or income-tax assessee.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must not be covered under EPFO, ESIC, government-funded NPS, or PM-SYM.",
+        "sourceQuote": "The applicant must not be covered under any National Pension Scheme contributed by the Central Government. The applicant must not be a member of the Employees' Provident Fund Organisation (EPFO). The applicant must not be covered under the Employees' State Insurance Corporation (ESIC) Scheme. The applicant must not be enrolled under the Pradhan Mantri Shram Yogi Maandhan Yojana.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank or Jan-Dhan Account Details",
+      "Self-Declaration of Annual Turnover",
+      "GSTIN (if turnover exceeds Rs. 40 lakh)"
+    ],
+    "howToApply": "Visit your nearest Common Services Centre (CSC) with your Aadhaar card and bank details to complete online registration and authentication.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nps-tsep",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-scheme_of_assistance_to_disabled-2cbd4b2b",
+    "schemeName": "Scheme Of Assistance To Disabled Persons For Purchase/Fitting Of Aids/Appliances (ADIP Scheme)",
+    "benefit": "Financial assistance to persons with disabilities for procuring modern assistive devices and aids up to Rs. 15,000+.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "has_disability",
+        "label": "Person with Disability",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "Holding a 40% Disability Certificate (Benchmark disability).",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Income Limit",
+        "operator": "<=",
+        "value": 360000,
+        "unit": "INR/year",
+        "sourceQuote": "Having monthly income from all sources not exceeding Rs. 30,000/- per month. In the case of dependents, the income of parents/guardians not exceeding Rs. 30,000/- per month.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must hold a valid disability certificate showing 40% or more disability.",
+        "sourceQuote": "Holding a 40% Disability Certificate (Benchmark disability).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Must not have received the same assistive device from any source during the last 3 years (1 year for children below 12 years).",
+        "sourceQuote": "Not having received assistance during the last 3 years for the same purpose from any source. However, for children below 12 years of age, the minimum time of assistance is one year.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Disability Certificate (40% or more)",
+      "Income Certificate",
+      "Address Proof (Aadhaar/Voter ID/Ration Card)",
+      "Passport Size Photographs",
+      "Non-Receipt Undertaking"
+    ],
+    "howToApply": "Register online via the ADIP or ARJUN portal, or approach your nearest District Implementing Agency, ALIMCO, or National Institute camp with documents.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/sadppfaa",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_shram_yogi_maan_d-cbfd01d0",
+    "schemeName": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
+    "benefit": "Assured monthly pension of Rs. 3,000 after age 60 for unorganised workers, with 50% family pension to spouse.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Entry Age",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "The applicant must have an entry age between 18 and 40 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum Entry Age",
+        "operator": "<=",
+        "value": 40,
+        "unit": "years",
+        "sourceQuote": "The applicant must have an entry age between 18 and 40 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual Income Limit",
+        "operator": "<=",
+        "value": 180000,
+        "unit": "INR/year",
+        "sourceQuote": "The applicant must have a monthly income of ₹15,000/- or less.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be an unorganized worker (e.g., street vendor, domestic worker, construction worker, artisan) with a Savings/Jan-Dhan account.",
+        "sourceQuote": "The applicant must be an unorganized worker, construction workers, domestic workers, cobbler etc.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income Tax Payer Exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "An income tax payer.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must not be engaged in the organized sector or be a member of EPFO, ESIC, NPS, or NPS-Traders.",
+        "sourceQuote": "Engaged in the organized sector. Holding membership in the Employees' Provident Fund Organization scheme. Holding membership in the National Pension Scheme. Holding membership in the Employees' State Insurance Corporation scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank or Jan-Dhan Passbook",
+      "Self-Certification at Enrollment"
+    ],
+    "howToApply": "Visit your nearest Common Services Centre (CSC) with your Aadhaar card and bank passbook, or enroll online through the Maandhan portal.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pm-sym",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-indira_gandhi_national_disabilit-1b433f87",
+    "schemeName": "Indira Gandhi National Disability Pension Scheme (IGNDPS)",
+    "benefit": "Monthly pension of Rs. 300 for BPL persons with severe or multiple disability (80%+) aged 18-79, and Rs. 500 at age 80+.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Age",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "The age of the applicant should be 18 years and above.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "has_disability",
+        "label": "Person with Disability",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant should be a physically or mentally disabled person.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "has_bpl_card",
+        "label": "Below Poverty Line (BPL) Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant should belong to the Below Poverty Line.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must have severe or multiple disability of 80% or more (dwarfs are also eligible).",
+        "sourceQuote": "The applicant's disability should be more than 80%. Dwarfs are also eligible for this scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Applicant must not be receiving pension benefits from any other Central or State Government social security pension scheme.",
+        "sourceQuote": "The applicant should not be receiving pension benefits from any other Central or State Government pension scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Disability Certificate (80% or more)",
+      "BPL Card",
+      "Aadhaar Card",
+      "Age Proof",
+      "Passport Size Photographs"
+    ],
+    "howToApply": "Apply online via the UMANG app or portal by searching for NSAP, or submit the form offline at your Gram Panchayat, Block, or Municipal office.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/igndps",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-indira_gandhi_national_widow_pen-1dead05d",
+    "schemeName": "Indira Gandhi National Widow Pension Scheme (IGNWPS)",
+    "benefit": "Monthly pension of Rs. 300 for BPL widows aged 40-79 years and Rs. 500 for those aged 80 years and above.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "It is a non-contributory pension scheme to provide social security to widows of poor family (BPL) of the society.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Age",
+        "operator": ">=",
+        "value": 40,
+        "unit": "years",
+        "sourceQuote": "The applicant must be a widow in the age group of 40-79 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum Age",
+        "operator": "<=",
+        "value": 79,
+        "unit": "years",
+        "sourceQuote": "The applicant must be a widow in the age group of 40-79 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "has_bpl_card",
+        "label": "Below Poverty Line (BPL) Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The applicant should belong to a household living below the poverty line according to the criteria prescribed by the Govt. of India.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be a widow who has not remarried, supported by her husband's death certificate.",
+        "sourceQuote": "Death Certificate of husband - With the name of the surviving wife(widow). Pension will be discontinued in case of remarriage of widow.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Pension is discontinued if the beneficiary remarries, moves above the poverty line, or receives another social security pension.",
+        "sourceQuote": "Pension will be discontinued once the widow moves above poverty line.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Husband's Death Certificate",
+      "BPL Card",
+      "Age Proof",
+      "Aadhaar Card",
+      "Bank or Post Office Passbook"
+    ],
+    "howToApply": "Apply online via the UMANG portal or state social security portal, or submit the application form offline at your Gram Panchayat, Block, or Municipal office.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/ignwps",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-nsap_indira_gandhi_national_old_-38e3046c",
+    "schemeName": "NSAP - Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+    "benefit": "Monthly pension of Rs. 200 for BPL senior citizens aged 60-79 years and Rs. 500 for those aged 80 years and above.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Age",
+        "operator": ">=",
+        "value": 60,
+        "unit": "years",
+        "sourceQuote": "The age of the applicant (male or female) should be 60 years or above.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "has_bpl_card",
+        "label": "Below Poverty Line (BPL) Status",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "Under IGNOAPS, citizens living Below Poverty Line and 60 years or above in age are eligible to apply.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Applicant must not be receiving any other pension or financial assistance from any other social security source.",
+        "sourceQuote": "Affidavit duly attested by Judicial Magistrate/Executive Magistrate that she/he is not in receipt of any pension/ financial assistance from any other source.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Duly Filled Application Form",
+      "BPL Card or Ration Card",
+      "Age Proof Certificate",
+      "Aadhaar Card",
+      "Bank Passbook"
+    ],
+    "howToApply": "Apply online via the UMANG app or portal using mobile OTP, or submit the application form offline at your local Gram Panchayat, Municipal, or Social Welfare office.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nsap-ignoaps",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-atal_pension_yojana_apy-c94ee2ea",
+    "schemeName": "Atal Pension Yojana (APY)",
+    "benefit": "Guaranteed monthly pension of Rs. 1,000 to Rs. 5,000 from age 60 based on contributions made between ages 18 and 40.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum Age",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "The minimum age of joining APY is 18 years and maximum age is 40 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum Entry Age",
+        "operator": "<=",
+        "value": 40,
+        "unit": "years",
+        "sourceQuote": "The minimum age of joining APY is 18 years and maximum age is 40 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must hold an active savings bank account or post office savings bank account for auto-debit of contributions.",
+        "sourceQuote": "APY is open to all citizens of India who have a savings bank account.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income Tax Payer Exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "From 1st October, 2022, any citizen who is or has been an income tax payer, shall not be eligible to join APY.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Savings Bank or Post Office Account Passbook",
+      "Identity and Address Proof",
+      "Active Mobile Number"
+    ],
+    "howToApply": "Apply online through the e-APY / NSDL portal or bank net banking, or visit your bank or post office branch to submit the APY registration form.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/apy",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-aponar_apon_ghar_home_loan_subsi-80de8b89",
+    "schemeName": "Aponar Apon Ghar Home Loan Subsidy Scheme (Assam)",
+    "benefit": "Home loan subsidy of ₹1 lakh to ₹2.50 lakh on first-home loans above ₹5 lakh for Assam residents with family income up to ₹20 lakh.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "state",
+        "label": "Permanent resident of Assam",
+        "operator": "==",
+        "value": "Assam",
+        "unit": null,
+        "sourceQuote": "The applicant must be a permanent resident of Assam.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Total annual family income up to ₹20,00,000",
+        "operator": "<=",
+        "value": 2000000,
+        "unit": "INR",
+        "sourceQuote": "The applicant's total family income from all sources must not exceed ₹20,00,000/-.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Confirm it is the family's first home and the housing loan (> ₹5 lakh) was sanctioned within Assam from an eligible scheduled, regional rural, or cooperative bank.",
+        "sourceQuote": "The applicant's housing loan must be more than ₹5,00,000/-. The applicant's housing loan must be sanctioned by the bank on or after 1 April 2019. The applicant's house must be the first home for the composite family.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Borrowers whose housing loan account is under Non-Performing Asset (NPA) status are excluded.",
+        "sourceQuote": "The applicant's loan account must not be under Non-Performing Assets (NPA) status.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Assam Residence Proof",
+      "Proof of Identity",
+      "Income Certificate",
+      "Land Ownership Documents",
+      "Bank Account and Loan Sanction Details"
+    ],
+    "howToApply": "Apply online via the Assam Finance Loans portal under Click here for Loan Subsidy, select Aponar Apon Ghar, and upload required documents.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/aag",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-mukhyamantri_gramin_peyjal_nishc-f176ed18",
+    "schemeName": "Mukhyamantri Gramin Peyjal Nishchay Yojana (Bihar)",
+    "benefit": "Supplies safe piped drinking water up to 70 litres per person daily to rural households in Bihar lacking piped water connections.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "state",
+        "label": "Resident of Bihar",
+        "operator": "==",
+        "value": "Bihar",
+        "unit": null,
+        "sourceQuote": "The applicant must be a resident of a rural area in Bihar.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Confirm the household is in rural Bihar, lacks an existing piped drinking water supply, and agrees to Gram Panchayat O&M guidelines.",
+        "sourceQuote": "The applicant must be a resident of a rural area in Bihar. The applicant must not already have a piped water supply connection.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Households that already have an existing piped water supply connection are excluded.",
+        "sourceQuote": "The applicant must not already have a piped water supply connection.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity Proof (Aadhaar or Voter ID)",
+      "Address Proof",
+      "Gram Panchayat Residence Proof"
+    ],
+    "howToApply": "Visit your Gram Panchayat office, complete the application form with household details, and submit identity and address proof for review.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/mgpny",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-atal_graha_jyoti_yojana_madhya_p-21a620cc",
+    "schemeName": "Atal Graha Jyoti Yojana (Madhya Pradesh)",
+    "benefit": "Provides subsidized electricity bills for Madhya Pradesh domestic consumers whose monthly electricity consumption is up to 150 units.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "state",
+        "label": "Resident of Madhya Pradesh",
+        "operator": "==",
+        "value": "Madhya Pradesh",
+        "unit": null,
+        "sourceQuote": "The applicant must be a resident of Madhya Pradesh.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Verify the connection is domestic with an approved load of 1 kW and monthly consumption not exceeding 150 units.",
+        "sourceQuote": "The applicant must be a domestic consumer with a monthly electricity consumption of up to 150 units. The applicant must have an approved load of 1 kilowatt for their electricity connection.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Commercial consumers and domestic consumers exceeding 150 units per month are excluded.",
+        "sourceQuote": "Consumers who exceed 150 units of monthly consumption are not eligible for the subsidy under this scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Proof of Identity",
+      "Proof of Address",
+      "Latest Electricity Bill"
+    ],
+    "howToApply": "No separate application is required; eligible domestic consumers in Madhya Pradesh are automatically enrolled through the electricity billing system.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/agjy",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-swachh_bharat_mission_urban_2_0-cbd96f87",
+    "schemeName": "Swachh Bharat Mission – Urban 2.0",
+    "benefit": "Provides ₹4,000 central incentive plus state share (₹12,000 in NE/hill states) for urban households to build a sanitary household toilet.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "Confirm the household resides in an urban area and lacks an individual household toilet or has an insanitary latrine.",
+        "sourceQuote": "Any household that does not have access to an individual household toilet ( 80% of urban households engaging in open defecation) or has an insanitary toilet.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Families that already received funds for constructing an individual household latrine under any earlier scheme are excluded.",
+        "sourceQuote": "In case a family has received funds for construction of IHHL under any earlier scheme, the same family would not be eligible to receive funds for toilets again",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Number",
+      "Bank Account Passbook",
+      "Applicant Photograph",
+      "Urban Address Proof"
+    ],
+    "howToApply": "Register on the IHHL portal or apply at your Urban Local Body office with identity proof, bank details, and urban residence details.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/sbm-u",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-swachh_bharat_mission_grameen_ph-24e87fa6",
+    "schemeName": "Swachh Bharat Mission (Grameen) Phase II",
+    "benefit": "Provides ₹12,000 incentive to eligible rural households for toilet construction along with village solid and liquid waste management.",
+    "rules": [
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "label": "Below Poverty Line (BPL) household",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "category",
+            "label": "Scheduled Caste (SC) or Scheduled Tribe (ST) household",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ],
+            "unit": null,
+            "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_disability",
+            "label": "Household with a physically disabled person",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "occupation",
+            "label": "Small/marginal farmer or landless labourer",
+            "operator": "in",
+            "value": [
+              "farmer",
+              "agricultural_labour"
+            ],
+            "unit": null,
+            "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Confirm if the rural household is headed by a woman.",
+            "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "Eligible households include: Below Poverty Line (BPL), Scheduled Castes (SCs) and Scheduled Tribes (STs), Households with physically disabled persons, Landless labourers with homestead, Small and marginal farmers, Women-headed households.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Confirm the household is located in a village and does not currently have a functional toilet.",
+        "sourceQuote": "Only those households (BPL, SCs, STs, households with physically disabled person, landless labourers with homestead, small and marginal farmers, and women headed households) in villages which do not have toilets",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Households that already received government financial assistance for toilet construction under any earlier programme are excluded.",
+        "sourceQuote": "and have not received any benefit for toilet construction under any other Government programme earlier, are eligible to apply for incentive for construction of toilets under Swachh Bharat Mission (Grameen).",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Number",
+      "Bank Account Passbook",
+      "Applicant Photograph"
+    ],
+    "howToApply": "Register and apply online at swachhbharatmission.ddws.gov.in; block or district authorities verify eligibility before releasing the incentive.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/sbm-g-ii",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-jal_jeevan_mission-d9096ab5",
+    "schemeName": "Jal Jeevan Mission",
+    "benefit": "Provides a Functional Household Tap Connection supplying 55 litres of safe piped drinking water per person daily to every rural home.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "Confirm the household is located in a rural area covered under the village water supply plan.",
+        "sourceQuote": "The broad objectives of the Mission are to provide FHTC to every rural household, schools, anganwadi centres, GP buildings, health centres, wellness centres and community buildings",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Identity Proof (Aadhaar or Voter ID)",
+      "Address Proof",
+      "Gram Panchayat Residence Proof"
+    ],
+    "howToApply": "No individual application is required; State Governments and Gram Panchayats assess village infrastructure and provide household tap connections.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/jjm",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pm_surya_ghar_muft_bijli_yojana-c5460656",
+    "schemeName": "PM – Surya Ghar: Muft Bijli Yojana",
+    "benefit": "Central subsidy of ₹30,000 (1 kW) to ₹78,000 (3 kW+) for households to install grid-connected rooftop solar panels and get free power.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "Confirm the household is an Indian citizen owning a home with a suitable roof and an active residential electricity connection.",
+        "sourceQuote": "The household must be an Indian citizen. The household must own a house with a roof that is suitable for installing solar panels. The household must have a valid electricity connection.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Households that have previously claimed any government subsidy for solar panels are excluded.",
+        "sourceQuote": "The household must not have availed any other subsidy for solar panels.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Proof of Identity",
+      "Proof of Address",
+      "Latest Electricity Bill",
+      "Roof Ownership Certificate"
+    ],
+    "howToApply": "Register at pmsuryaghar.gov.in with your state, DISCOM, and consumer number, apply for rooftop solar, and install through an empanelled vendor.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pmsgmb",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_awaas_yojana_gram-ce6b3ec7",
+    "schemeName": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)",
+    "benefit": "Assistance of ₹1.20 lakh in plains or ₹1.30 lakh in hilly areas for rural houseless or kutcha-house families to build a pucca house.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "Confirm rural household is houseless or lives in a zero, one, or two-room kutcha house under SECC 2011 / Awaas+ priority list.",
+        "sourceQuote": "The universe of eligible beneficiaries under PMAY-G will include all the houseless households living in zero, one, or two-room houses with kutcha walls and kutcha roofs (as per SECC data, and subject to the exclusion process).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Household member is a government employee",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "Household with any member as a Government employee.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Household pays income tax",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "Paying income tax.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Check SECC automatic exclusion parameters including motorized vehicles, KCC limit of ₹50,000+, monthly member income above ₹10,000, or 2.5+ acres of irrigated land.",
+        "sourceQuote": "From the remaining set of households, all households fulfilling any one of the 13 parameters listed below are automatically excluded:- Motorised two/three/four wheeler/ fishing boat. Mechanised three/four-wheeler agricultural equipment. Kisan Credit Card with a credit limit of Rs.50,000 or above.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "MGNREGA Job Card",
+      "Bank Passbook",
+      "Swachh Bharat Mission (SBM) Number",
+      "No Pucca House Affidavit"
+    ],
+    "howToApply": "No separate application is needed; beneficiaries are selected from SECC 2011 and Awaas+ Permanent Waiting Lists verified by the Gram Sabha.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pmay-g",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_awas_yojana_urban-7198a080",
+    "schemeName": "Pradhan Mantri Awas Yojana – Urban 2.0 (PMAY-U 2.0)",
+    "benefit": "Financial assistance up to ₹2.50 lakh or home loan interest subsidy up to ₹1.80 lakh for urban EWS/LIG/MIG families to own a pucca house.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual household income up to ₹9,00,000 (EWS/LIG/MIG)",
+        "operator": "<=",
+        "value": 900000,
+        "unit": "INR",
+        "sourceQuote": "Households belonging to EWS, LIG and MIG category with an annual income of up to ₹3 lakh, ₹6 lakh and ₹9 lakh, respectively will be Eligibility to avail the benefit of the Scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Verify that the family resides in a covered urban area and does not own a pucca house anywhere in India.",
+        "sourceQuote": "Families belonging to EWS/LIG/MIG segments, having no pucca house anywhere in the country, are eligible to purchase or construct a house under PMAY-U 2.0.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Households that received benefits under any Central, State, or local government housing scheme in the past 20 years are excluded.",
+        "sourceQuote": "Applicants who have availed benefits from any housing scheme of Central Govt., State Govt., or Local Self Govt. in the last 20 years will not be eligible for PMAY-U 2.0..",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card or Virtual ID",
+      "Family Income Certificate",
+      "Urban Residence Proof",
+      "Land Ownership Document (for BLC)",
+      "Bank Account Details"
+    ],
+    "howToApply": "Apply online at pmaymis.gov.in using Aadhaar OTP verification, or visit your Urban Local Body or Common Service Centre with income and property documents.",
+    "sourceFile": "https://pmaymis.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-national_career_service_centers_-8ec7f102",
+    "schemeName": "National Career Service Centers For SC/STs",
+    "benefit": "Free career counselling, competitive exam coaching, computer training, and Rs 1,000 monthly stipend for unemployed SC/ST youth.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "category",
+        "label": "SC or ST category",
+        "operator": "in",
+        "value": [
+          "SC",
+          "ST"
+        ],
+        "unit": null,
+        "sourceQuote": "The applicant must belong to the Scheduled Caste (SC) or the Scheduled Tribe (ST) category.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual family income up to Rs 3 lakh",
+        "operator": "<=",
+        "value": 300000,
+        "unit": "INR/year",
+        "sourceQuote": "The family annual income of the applicant should not be more than ₹3,00,000/- per annum.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be an unemployed jobseeker who has passed Class 12 (10+2) and holds an active Employment Exchange registration.",
+        "sourceQuote": "The applicant must be an unemployed jobseeker. The applicant must be registered with an Employment Exchange. The applicant must have passed 10+2 (Minimum educational qualification for coaching or courses).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Employed individuals are ineligible for registration, and trainees must maintain at least 80% monthly attendance to receive the Rs 1,000 monthly stipend.",
+        "sourceQuote": "You must maintain a minimum of 80% attendance in a particular month to be eligible for the stipend of ₹1,000/-.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "SC/ST Caste Certificate",
+      "Class 12 (10+2) Marksheet",
+      "Employment Exchange Registration Card",
+      "Family Income Certificate",
+      "Aadhaar Card and Bank Account Details"
+    ],
+    "howToApply": "Obtain and submit the application form with self-attested documents in person or by email to the nearest National Career Service Center (NCSC) for SC/STs.",
+    "sourceFile": "https://www.ncs.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-prime_minister_s_internship_sche-ec3517be",
+    "schemeName": "Prime Minister's Internship Scheme (PMIS)",
+    "benefit": "Paid 6 to 12-month internships in top Indian companies with Rs 9,000 monthly stipend, Rs 6,000 joining grant, and insurance.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Eligible youth between 18-25 years of age can apply through the official PMIS portal (www.pminternship.mca.gov.in) and explore internship opportunities aligned with their interests and career aspirations.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum age 25 years",
+        "operator": "<=",
+        "value": 25,
+        "unit": "years",
+        "sourceQuote": "Eligible youth between 18-25 years of age can apply through the official PMIS portal (www.pminternship.mca.gov.in) and explore internship opportunities aligned with their interests and career aspirations.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual family income below Rs 12 lakh",
+        "operator": "<=",
+        "value": 1200000,
+        "unit": "INR/year",
+        "sourceQuote": "Family income should generally be below ₹12 lakh per annum.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must have passed Class 10, Class 12, ITI, Diploma, or be a graduate/final-year student, and must not be in full-time employment.",
+        "sourceQuote": "Eligible candidates aged 18–25 (not in full-time employment) upon selection receive ₹9000/month, a ₹6000 joining grant, and hands-on exposure.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Government employee exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "If any member of the family is a permanent/regular government employee.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Candidates with a permanent government employee in the family, graduates from IITs/IIMs/NLUs/IISER/NID/IIIT, or those with CA/MBBS/MBA/Master's degrees (unless eligible final-year PG) are excluded.",
+        "sourceQuote": "Graduates from IITs, IIMs, National Law Universities, IISER, NIDs, and IIITs. Those having qualifications such as CA, CMA, CS, MBBS, BDS, MBA, any master's or higher degree.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Educational Qualification Certificates",
+      "Self-declaration of Family Income",
+      "Aadhaar-seeded Bank Account Details"
+    ],
+    "howToApply": "Register on pminternship.mca.gov.in with an Aadhaar-linked mobile number, complete DigiLocker e-KYC, generate your profile, and apply to matched internships.",
+    "sourceFile": "https://pminternship.mca.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-deen_dayal_upadhyaya_grameen_kau-ff077a58",
+    "schemeName": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+    "benefit": "Free job-linked skill training, residential support, certification, and placement assistance for poor rural youth.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 15 years",
+        "operator": ">=",
+        "value": 15,
+        "unit": "years",
+        "sourceQuote": "The target group for DDU-GKY is poor rural youth in the age group 15-35.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum age 45 years (relaxed limit)",
+        "operator": "<=",
+        "value": 45,
+        "unit": "years",
+        "sourceQuote": "The upper age limit for women candidates, and candidates belonging to Particularly Vulnerable Tribal Groups (PVTGs), Persons with Disabilities (PwDs), Transgender and other Special Groups like rehabilitated bonded labor, victims of trafficking, manual scavengers, trans-genders, HIV-positive persons, etc shall be 45 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must reside in a rural area; standard upper age limit is 35 years (relaxed to 45 years for women, PwDs, PVTGs, transgender, and special groups).",
+        "sourceQuote": "The target group for DDU-GKY is poor rural youth in the age group 15-35.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "label": "Below Poverty Line (BPL) card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Ways to show your household is eligible. Name on the BPL or eligible-poor-household list; Antyodaya Anna Yojana or BPL ration/PDS card; A household member worked at least 15 days under MGNREGS in the last financial year",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_antyodaya_card",
+            "label": "Antyodaya Anna Yojana (AAY) card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Antyodaya Anna Yojana or BPL ration/PDS card",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Household member completed at least 15 days of work under MGNREGS in the last financial year, or household is listed in SECC/SHG poor household records.",
+            "sourceQuote": "MGNREGA worker card of any member of household, with a minimum of 15 days of completed work in the last 12 months.",
+            "pageNumber": 1
+          }
+        ],
+        "label": "Poor rural household proof",
+        "sourceQuote": "Ways to show your household is eligible. Name on the BPL or eligible-poor-household list; Antyodaya Anna Yojana or BPL ration/PDS card; A household member worked at least 15 days under MGNREGS in the last financial year",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Youth residing in urban areas or from households without valid poor-household verification are ineligible.",
+        "sourceQuote": "The program focuses on the rural poor youth",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card or Birth Certificate",
+      "BPL or AAY Ration Card or MGNREGS Job Card",
+      "Educational Qualification Certificate",
+      "Bank Account Passbook"
+    ],
+    "howToApply": "Register your interest on the Kaushal Bharat portal (kaushalbharat.gov.in), locate an authorized DDU-GKY training centre in your district, and attend counselling.",
+    "sourceFile": "https://kaushalbharat.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-prime_minister_s_employment_gene-7a75cf83",
+    "schemeName": "Prime Minister's Employment Generation Programme (PMEGP)",
+    "benefit": "15% to 35% margin money subsidy on new micro-enterprises up to Rs 50 lakh (manufacturing) or Rs 20 lakh (services).",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Any individual, above 18 years of age is eligible to avail benefits under PMEGP.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a new non-farm project; minimum Class 8 pass is required if project cost exceeds Rs 10 lakh (manufacturing) or Rs 5 lakh (services).",
+        "sourceQuote": "At least VIII standard pass for projects costing above Rs.10 lakh in the manufacturing sector and above Rs. 5 lakh in the business / service sector.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Existing business units and applicants or families who have already availed subsidy under PMRY, REGP, PMEGP, or other government subsidy schemes are excluded.",
+        "sourceQuote": "Existing Units (under PMRY, REGP or any other scheme of Government of India or State Government) and the units that have already availed Government Subsidy under any other scheme of Government of India or State Government are NOT eligible.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Detailed Project Report (DPR)",
+      "Educational Qualification Certificate",
+      "Caste or Special Category Certificate"
+    ],
+    "howToApply": "Submit an online application under 'Application For New Unit' on kviconline.gov.in along with your Detailed Project Report and supporting documents.",
+    "sourceFile": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-stand_up_india_scheme-736ef4f8",
+    "schemeName": "Stand-Up India Scheme",
+    "benefit": "Composite bank loans from Rs 10 lakh to Rs 1 crore for SC/ST and women entrepreneurs setting up greenfield enterprises.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "SC/ST and/or woman entrepreneurs, above 18 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "category",
+            "label": "Scheduled Caste or Scheduled Tribe",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ],
+            "unit": null,
+            "sourceQuote": "The objective of this scheme is to facilitate bank loans between Rs. 10 lakh and Rs. 1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "gender",
+            "label": "Woman entrepreneur",
+            "operator": "==",
+            "value": "female",
+            "unit": null,
+            "sourceQuote": "The objective of this scheme is to facilitate bank loans between Rs. 10 lakh and Rs. 1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise.",
+            "pageNumber": 1
+          }
+        ],
+        "label": "SC/ST or Woman entrepreneur",
+        "sourceQuote": "A scheme by Ministry of Finance for financing SC/ST and/or Women Entrepreneurs by facilitating bank loans for setting up a greenfield project enterprise in manufacturing, services, trading sector and activities allied to agriculture.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Loan must be for a first-time greenfield enterprise in manufacturing, services, trading, or agri-allied sectors (with 51%+ SC/ST or woman stake if non-individual).",
+        "sourceQuote": "Loans under the scheme is available for only green field project. In case of non-individual enterprises, 51% of the shareholding and controlling stake should be held by either SC/ST and/or Women Entrepreneur.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Borrowers in default to any bank or financial institution, or seeking loans for existing non-greenfield ventures, are ineligible.",
+        "sourceQuote": "Borrower should not be in default to any bank/financial institution",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity Proof (Aadhaar or PAN)",
+      "Address Proof",
+      "Caste Certificate (for SC/ST applicants)",
+      "Business Plan or Project Report",
+      "Bank Statements (6 Months)"
+    ],
+    "howToApply": "Register online at standupmitra.in, apply directly at any Scheduled Commercial Bank branch, or seek handholding support via your Lead District Manager.",
+    "sourceFile": "https://www.standupmitra.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pm_street_vendor_s_atmanirbhar_n-2c752449",
+    "schemeName": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "benefit": "Collateral-free working capital loans of Rs 15,000, Rs 25,000, and Rs 50,000 with 7% interest subsidy and digital cashback.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "The beneficiary must be 18 years and above to avail the benefits under the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be a street vendor/hawker in an Urban Local Body area holding a Certificate of Vending, ULB ID card, survey listing, or ULB/TVC Letter of Recommendation.",
+        "sourceQuote": "Street vendors in possession of Certificate of Vending / Identity Card issued by Urban Local Bodies (ULBs).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Persons not engaged in street vending or lacking a ULB Certificate of Vending, survey record, or Letter of Recommendation are ineligible.",
+        "sourceQuote": "The responsibility for conducting surveys, issuing Certificates of Vending etc. rests with the respective Urban Local Bodies and State/UT Governments.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Certificate of Vending or ULB Letter of Recommendation",
+      "Bank Account Passbook",
+      "Active Mobile Number"
+    ],
+    "howToApply": "Apply online at pmsvanidhi.mohua.gov.in or via the PM SVANidhi mobile app, or seek assistance from your Urban Local Body (ULB) or Common Service Centre.",
+    "sourceFile": "https://pmsvanidhi.mohua.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pm_vishwakarma_scheme-361198e7",
+    "schemeName": "PM Vishwakarma Scheme",
+    "benefit": "Skill training with Rs 500/day stipend, Rs 15,000 toolkit e-voucher, and collateral-free loans up to Rs 3 lakh at 5% interest.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "On the date of registration for the scheme, the minimum age of the applicant should be 18 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be a self-employed artisan or craftsperson working with hands and tools in the unorganized sector in one of 18 specified traditional trades.",
+        "sourceQuote": "An artisan or crafts person working with hands and tools and engaged in one of the above family-based traditional trades, in unorganized sector on self-employment basis, shall be eligible for registration under PM Vishwakarma.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Restricted to one family member (spouse and unmarried children), with no outstanding credit-based self-employment loans under PMEGP, PM SVANidhi, or MUDRA in the past 5 years.",
+        "sourceQuote": "The registration and benefits under the Scheme shall be restricted to one member of the family.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Government employee exclusion",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "A person in government service and their family members shall not be eligible under the Scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Immediate family members (spouse and unmarried children) of a person in government service are excluded.",
+        "sourceQuote": "A person in government service and their family members shall not be eligible under the Scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Bank Account Passbook",
+      "Aadhaar-linked Mobile Number"
+    ],
+    "howToApply": "Visit your nearest Common Service Centre (CSC) with Aadhaar, bank details, and Ration Card for biometric authentication and registration on pmvishwakarma.gov.in.",
+    "sourceFile": "https://pmvishwakarma.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_mudra_yojana_pmmy-3c1179f6",
+    "schemeName": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "benefit": "Collateral-free micro and small business loans up to Rs 20 lakh across Shishu, Kishore, Tarun, and Tarun Plus categories.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Age: Legally able to sign a loan agreement, normally at least 18.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must require credit for a non-corporate, non-farm income-generating business in manufacturing, trading, services, or agri-allied activities.",
+        "sourceQuote": "The scheme facilitates micro credit/Loan up to Rs. 20 lakhs to income generating micro enterprises engaged in the non farm sector in manufacturing, trading or service sectors including activities allied to agriculture.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Applicants who are defaulters to any bank or financial institution, or seeking loans for primary farming, are not eligible.",
+        "sourceQuote": "The applicant should not be a defaulter to any bank or financial institution and should have a satisfactory credit track record.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity Proof (Aadhaar or Voter ID)",
+      "Address Proof",
+      "Business Plan or Project Report",
+      "Business Registration or License",
+      "Bank Statement (6 Months)"
+    ],
+    "howToApply": "Apply online on the JanSamarth portal (jansamarth.in) under Business Activity Loan or submit a MUDRA loan application at any participating bank, NBFC, or MFI.",
+    "sourceFile": "https://www.mudra.org.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_kaushal_vikas_yoj-e5c938a4",
+    "schemeName": "Pradhan Mantri Kaushal Vikas Yojana 4.0 (PMKVY 4.0) - Short Term Training",
+    "benefit": "Free industry-relevant short-term skill training (300-600 hours), certification, and placement support for Indian youth.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 15 years",
+        "operator": ">=",
+        "value": 15,
+        "unit": "years",
+        "sourceQuote": "Short-Term Training. 15–45 years. Fresh skills, reskilling or upskilling for dropouts, people out of education and unemployed youth.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum age 45 years",
+        "operator": "<=",
+        "value": 45,
+        "unit": "years",
+        "sourceQuote": "Short-Term Training. 15–45 years. Fresh skills, reskilling or upskilling for dropouts, people out of education and unemployed youth.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must be a school/college dropout or unemployed youth of Indian nationality meeting the chosen NSQF job role prerequisites with valid Aadhaar.",
+        "sourceQuote": "STT component imparted at PMKVY Training Centres (TC) is expected to benefit candidates of Indian nationality who are either school/college dropouts or unemployed.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Candidates without valid Aadhaar enrolment or who do not meet the educational or fitness prerequisites for the chosen job role are ineligible.",
+        "sourceQuote": "Indian nationals possessing valid Aadhaar. Fulfilling eligibility criteria of the respective job role.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "Educational Qualification Certificate",
+      "Bank Account Passbook",
+      "Passport-size Photograph"
+    ],
+    "howToApply": "Register on Skill India Digital Hub (skillindiadigital.gov.in) using Aadhaar e-KYC, select an approved PMKVY 4.0 course, and enroll at a nearby training centre.",
+    "sourceFile": "https://www.skillindiadigital.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-subhadra_yojana-88be7ce1",
+    "schemeName": "Subhadra Yojana",
+    "benefit": "Transfers Rs. 10,000 per year in two instalments over five years (Rs. 50,000 total) to eligible women aged 21-59 in Odisha.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Female applicant",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "Permanent resident of Odisha (women only); Aged between 21 and 60 years",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "state",
+        "label": "Permanent resident of Odisha",
+        "operator": "==",
+        "value": "Odisha",
+        "unit": null,
+        "sourceQuote": "Permanent resident of Odisha (women only); Aged between 21 and 60 years",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 21 years",
+        "operator": ">=",
+        "value": 21,
+        "unit": "years",
+        "sourceQuote": "Age: 21 or more and below 60; birth date as on Aadhaar",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Below 60 years of age",
+        "operator": "<=",
+        "value": 59,
+        "unit": "years",
+        "sourceQuote": "Age: 21 or more and below 60; birth date as on Aadhaar",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "annual_household_income",
+            "label": "Annual family income up to Rs. 2,50,000",
+            "operator": "<=",
+            "value": 250000,
+            "unit": "INR",
+            "sourceQuote": "Eligibility covers women aged 21 to under 60 who are Odisha residents and are either covered under NFSA/SFSS or have family annual income below Rs 2.5 lakh.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Family is covered under National Food Security Act (NFSA) or State Food Security Scheme (SFSS).",
+            "sourceQuote": "Be covered under NFSA/SFSS, or, where applicable, belong to a family with annual income not exceeding ₹2.50 lakh.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "Eligibility covers women aged 21 to under 60 who are Odisha residents and are either covered under NFSA/SFSS or have family annual income below Rs 2.5 lakh.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant must have an active single-holder Aadhaar-enabled DBT bank account and complete e-KYC verification.",
+        "sourceQuote": "Single-holder bank account that is Aadhaar-enabled and DBT-enabled;",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income tax payer excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "income-tax payers, MPs/MLAs, government/PSU employees or pensioners within the household",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Government employee excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "income-tax payers, MPs/MLAs, government/PSU employees or pensioners within the household",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_pensioner",
+        "label": "Government pensioner excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "income-tax payers, MPs/MLAs, government/PSU employees or pensioners within the household",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Excluded if receiving Rs. 1,500+ per month from another scheme, or if household includes an income-tax payer, govt/PSU employee, pensioner, MP/MLA, four-wheeler, or large landholding.",
+        "sourceQuote": "Exclusion criteria mirror those of the Maharashtra scheme: women receiving Rs 1,500 or more from another government yojana; income-tax payers, MPs/MLAs, government/PSU employees or pensioners within the household; and households with certain four-wheelers or larger land holdings.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity proof for e-KYC",
+      "NFSA or SFSS ration card (or income certificate)",
+      "Odisha residence proof",
+      "Single-holder bank account passbook",
+      "Passport-size photograph"
+    ],
+    "howToApply": "Submit the free printed form at an Anganwadi Centre, Mo Seba Kendra, or CSC, or apply via subhadra.odisha.gov.in with Aadhaar e-KYC.",
+    "sourceFile": "https://subhadra.odisha.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-mukhyamantri_majhi_ladki_bahin_y-341183f6",
+    "schemeName": "Mukhyamantri - Majhi Ladki Bahin Yojana",
+    "benefit": "Transfers Rs. 1,500 per month via DBT to eligible women aged 21-65 in Maharashtra for financial independence and nutrition.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Female applicant",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant should be a female.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "state",
+        "label": "Resident of Maharashtra",
+        "operator": "==",
+        "value": "Maharashtra",
+        "unit": null,
+        "sourceQuote": "The applicant should be a resident of Maharashtra state.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 21 years",
+        "operator": ">=",
+        "value": 21,
+        "unit": "years",
+        "sourceQuote": "The applicant's age should be between 21-65 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Maximum age 65 years",
+        "operator": "<=",
+        "value": 65,
+        "unit": "years",
+        "sourceQuote": "The applicant's age should be between 21-65 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual family income up to Rs. 2,50,000",
+        "operator": "<=",
+        "value": 250000,
+        "unit": "INR",
+        "sourceQuote": "The annual income of the applicant's family should not exceed ₹2,50,000/-.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must hold a single-holder Aadhaar-linked DBT bank account and be married, widowed, divorced, abandoned, or one unmarried woman in the family.",
+        "sourceQuote": "The applicant should have their bank account with an Aadhaar link.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_income_tax_payer",
+        "label": "Income tax payer excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The family member is an income taxpayer.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "label": "Regular government employee excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "The family members are working as regular/permanent employees in a government department/undertaking/board/government of India or local body of the state government",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "is_government_pensioner",
+        "label": "Government pensioner excluded",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "or are drawing pensions after retirement.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Excluded if any family member is an income-tax payer, regular govt/PSU employee, pensioner, MP/MLA, owns a four-wheeler (excluding tractor), or gets Rs. 1,500+/month from another scheme.",
+        "sourceQuote": "women already receiving Rs 1,500 or more monthly under another government scheme; income-tax payers; MPs/MLAs; government or PSU employees within the household; and households owning disqualifying assets such as four-wheelers (excluding tractors).",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity proof",
+      "Maharashtra domicile or 15-year residence proof",
+      "Family income certificate (or yellow/orange ration card)",
+      "Aadhaar-linked bank passbook",
+      "Signed self-declaration (Hamipatra)"
+    ],
+    "howToApply": "Apply online at ladakibahin.maharashtra.gov.in or through an Anganwadi centre, Setu Kendra, or municipal ward office and complete e-KYC.",
+    "sourceFile": "https://ladakibahin.maharashtra.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-new_swarnima_scheme_for_women-d1272055",
+    "schemeName": "New Swarnima Scheme For Women",
+    "benefit": "Provides term loans up to Rs. 2 lakh at 5% annual interest to Backward Class women entrepreneurs with zero beneficiary contribution.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Woman entrepreneur",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant must be a woman belonging to a Backward Class notified by the Central Government or a State Government.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Yes, the applicant should be atleast 18 years in age in order to be eligible to apply to this scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "category",
+        "label": "Notified Backward Class (OBC)",
+        "operator": "==",
+        "value": "OBC",
+        "unit": null,
+        "sourceQuote": "The applicant must be a woman belonging to a Backward Class notified by the Central Government or a State Government.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "label": "Annual family income below Rs. 3,00,000",
+        "operator": "<=",
+        "value": 300000,
+        "unit": "INR",
+        "sourceQuote": "The applicant's annual family income must be less than ₹3 lakh.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Excluded if the proposed enterprise is outside agriculture and allied activities, small business, artisan, technical trade, or transport and service sectors.",
+        "sourceQuote": "NBCFDC supports the economically weaker section in developing self-employment ventures only under the following sectors: Agriculture and Allied Activities. Small Business. Artisan and Traditional Occupation. Technical and Professional Trades/Courses. Transport and Service Sector.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity proof",
+      "Ration card",
+      "Domicile certificate",
+      "Backward Class (OBC) caste certificate",
+      "Family annual income certificate"
+    ],
+    "howToApply": "Apply online through the loan portal at nbcfdc.gov.in or submit the application form at the nearest State Channelizing Agency or partner bank.",
+    "sourceFile": "https://nbcfdc.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-one_stop_centre_sakhi_scheme-510c779a",
+    "schemeName": "One Stop Centre (Sakhi) Scheme",
+    "benefit": "Provides 24x7 medical aid, legal advice, police support, counselling, and temporary shelter to women affected by violence.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Female beneficiary (all ages including minor girls)",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "One Stop Centres supports all women including girls below 18 years of age affected by violence, irrespective of caste, class, religion, region, sexual orientation or marital status.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Open to any woman or girl below 18 years facing domestic, sexual, workplace, or public-space violence or distress.",
+        "sourceQuote": "The One Stop Centre (OSC) scheme is being implemented by the Government across the country since 1st April, 2015 to provide integrated support and assistance under one roof to women affected by violence and those in distress, both in private and public spaces.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "No caste, class, religion, income, or marital status exclusions apply to women and girls affected by violence.",
+        "sourceQuote": "irrespective of caste, class, religion, region, sexual orientation or marital status.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "No mandatory documents for emergency assistance",
+      "Identity proof (optional, if available)",
+      "Medical or police report copy (if applicable)"
+    ],
+    "howToApply": "Call Women Helpline 181 or Emergency 112, visit the nearest district One Stop Centre (Sakhi), or book an appointment via missionshakti.wcd.gov.in.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/osc",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-namo_drone_didi_scheme-a77d87d4",
+    "schemeName": "Namo Drone Didi Scheme",
+    "benefit": "Provides 80% subsidy up to Rs. 8 lakh on agricultural drones and free 15-day pilot training to selected women Self-Help Groups.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Woman SHG member",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "NAMO Drone Didi is a Central Sector Scheme that gives agricultural drones to selected Women SHGs and their Cluster Level Federations (CLFs) under DAY-NRLM.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must belong to a Women SHG or Cluster Level Federation under DAY-NRLM selected in an identified agricultural drone-demand cluster.",
+        "sourceQuote": "The implementation of the scheme hinges on rightful selection of the area/cluster and SHG groups in Rural Areas under DAY - NRLM where there is demand for drone to provide agriculture services.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Individual women or farmers cannot apply independently; drones are allotted only to selected Women SHGs or CLFs.",
+        "sourceQuote": "A group is selected, not an individual. The drone goes to a selected Women Self-Help Group or Cluster Level Federation under DAY-NRLM.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "DAY-NRLM SHG or CLF registration record",
+      "SHG resolution for drone service enterprise",
+      "Pilot nominee identity and qualification proof",
+      "SHG bank account passbook"
+    ],
+    "howToApply": "Women SHGs under DAY-NRLM are selected at cluster level by State Rural Livelihood Missions, Lead Fertilizer Companies, and Agriculture Departments.",
+    "sourceFile": "https://namodronedidi.da.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-lakhpati_didi_initiative_day_nrl-15e23ce7",
+    "schemeName": "Lakhpati Didi Initiative (DAY-NRLM)",
+    "benefit": "Equips women SHG members with livelihood planning, skill training, credit linkage, and market access to earn Rs. 1 lakh+ annually.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Woman SHG member",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "Woman must be an active member of a registered Self-Help Group (SHG) under DAY-NRLM",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a permanent rural resident and an active member of a registered DAY-NRLM Self-Help Group adopting an approved livelihood plan.",
+        "sourceQuote": "Lakhpati Didi is a livelihood initiative under DAY-NRLM. It helps women Self-Help Group members build several sources of household income through livelihood planning, skills, credit, market access, technology and links to other Government schemes.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Excluded if not enrolled as a member of a registered rural Self-Help Group under DAY-NRLM.",
+        "sourceQuote": "There is no national application form. Women are identified through their SHGs.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "SHG membership record",
+      "Identity proof",
+      "Proof of rural residence",
+      "Individual or household livelihood plan",
+      "Bank account passbook"
+    ],
+    "howToApply": "There is no standalone national form; contact your Village Organisation, Community Resource Person, or Block Mission Management Unit to prepare a livelihood plan.",
+    "sourceFile": "https://lakhpatididi.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-deendayal_antyodaya_yojana_natio-9c30686a",
+    "schemeName": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+    "benefit": "Mobilises rural women into Self-Help Groups with Revolving Fund, Community Investment Fund, and interest subvention on bank loans.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Woman member of rural household",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "One member (preferably a woman) from each rural poor household would be brought under the Self Help Group (SHG) network.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must belong to a rural household and join an active SHG practicing Panchasutras (regular meetings, savings, inter-loaning, timely repayment, and books of accounts).",
+        "sourceQuote": "SHGs should be in active existence at least for the last 6 months as per the books of account of SHGs and not from the date of opening of the S/B account. SHGs should be practicing 'Panchasutras'",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "SHGs that fail NABARD grading norms or do not maintain regular savings and timely repayments are not eligible for credit linkage.",
+        "sourceQuote": "Qualified as per grading norms fixed by NABARD.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity proof",
+      "Proof of rural residence",
+      "SHG membership and resolution record",
+      "Passport-size photographs",
+      "SHG bank passbook copy"
+    ],
+    "howToApply": "Join or form a women's Self-Help Group through your local Village Organisation or Block Mission Management Unit under your State Rural Livelihoods Mission.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/day-nrlm",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_ujjwala_yojana_pm-1b11fb9a",
+    "schemeName": "Pradhan Mantri Ujjwala Yojana (PMUY 2.0)",
+    "benefit": "Provides deposit-free LPG connection with Rs. 1,600 cash assistance, free stove, and first refill to women from poor households.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Adult woman applicant",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant must be a woman who has attained 18 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Minimum age 18 years",
+        "operator": ">=",
+        "value": 18,
+        "unit": "years",
+        "sourceQuote": "Applicant must have attained 18 years of age.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "label": "Below Poverty Line (BPL) household",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "provide free LPG (liquefied petroleum gas) connections to women from below-poverty-line households.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_antyodaya_card",
+            "label": "Antyodaya Anna Yojana (AAY) household",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Adult woman belonging to any of the following categories: SC Households; ST Households; Pradhan Mantri Awas Yojana (Gramin); Most Backward Classes; Antyodaya Anna Yojana (AAY)",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "category",
+            "label": "SC or ST household",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ],
+            "unit": null,
+            "sourceQuote": "Adult woman belonging to any of the following categories: SC Households; ST Households",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Household belongs to PMAY-G, Most Backward Classes, Tea/Ex-Tea Garden tribes, Forest Dwellers, Island/River Islands, SECC AHL TIN, or 14-point poor household declaration.",
+            "sourceQuote": "SECC Households (AHL TIN); Poor Household as per 14-point declaration.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "Adult woman belonging to any of the following categories. SC Households; ST Households; Pradhan Mantri Awas Yojana (Gramin); Most Backward Classes; Antyodaya Anna Yojana (AAY); Tea and Ex- Tea Garden tribes; Forest Dwellers; People residing in Islands and River Islands; SECC Households (AHL TIN); Poor Household as per 14-point declaration.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "No existing domestic LPG connection should be registered in the name of any family member in the household.",
+        "sourceQuote": "There should not be any other LPG connections in the same household.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Male applicants excluded",
+        "operator": "!=",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "Male Member from a household cannot apply for the scheme.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Excluded if any household member already has an LPG connection or meets any of the 14-point deprivation exclusion criteria.",
+        "sourceQuote": "the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Identity and e-KYC proof",
+      "Ration card or family composition proof",
+      "Proof of address (or migrant declaration)",
+      "Bank passbook copy",
+      "Signed 14-point deprivation declaration"
+    ],
+    "howToApply": "Apply online at pmuy.gov.in by selecting an OMC distributor (Indane, HP, or Bharat Gas) or submit the Ujjwala KYC form at your nearest LPG distributor.",
+    "sourceFile": "https://www.pmuy.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-sukanya_samriddhi_yojana_ssy-f404abbc",
+    "schemeName": "Sukanya Samriddhi Yojana (SSY)",
+    "benefit": "Offers 8.2% annual compound interest and Section 80C tax benefits on savings for a girl child's education and marriage.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "label": "Girl child (Female beneficiary)",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "Account can be opened in the name of a girl child till she attains the age of 10 years.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "label": "Girl child below 10 years of age",
+        "operator": "<=",
+        "value": 9,
+        "unit": "years",
+        "sourceQuote": "The account may be opened by one of the guardian in the name of a girl child, who has not attained the age of ten years as on the date of opening of the account.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Girl child must be a resident Indian citizen; a family may open accounts for up to two girl children (exceptions for twins/triplets).",
+        "sourceQuote": "An account under this Scheme may be opened for a maximum of two girl children in one family: Provided that more than two accounts may be opened in a family if such children are born in the first or in the second order of birth or in both",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "manual_check",
+        "description": "Excluded if a Sukanya Samriddhi Account already exists in the girl child's name or if the beneficiary is a non-resident Indian.",
+        "sourceQuote": "Every account holder shall have a single account under this Scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Girl child's birth certificate",
+      "Guardian identity proof",
+      "Guardian address proof",
+      "Passport-size photographs",
+      "Completed Form-1 application"
+    ],
+    "howToApply": "Visit any Post Office or authorised commercial bank with filled Form-1, the girl child's birth certificate, guardian KYC documents, and an initial deposit of at least Rs. 250.",
+    "sourceFile": "https://www.nsiindia.gov.in/",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-chief_minister_s_comprehensive_h-f53b5ab0",
+    "schemeName": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+    "benefit": "Cashless health insurance cover up to ₹5 lakh per family per year for specified procedures in Tamil Nadu empanelled hospitals.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "state",
+        "operator": "==",
+        "value": "Tamil Nadu",
+        "unit": null,
+        "sourceQuote": "The Chief Minister's Comprehensive Health Insurance Scheme is intended for the residents of Tamil Nadu who meet the specified eligibility criteria.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "annual_household_income",
+        "operator": "<=",
+        "value": 120000,
+        "unit": "INR",
+        "sourceQuote": "To qualify for benefits under the scheme, the applicant's name must be present in the family card, and their family's annual income should be less than Rs. 1,20,000/- per annum.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicant's name must be present in the Tamil Nadu family ration card.",
+        "sourceQuote": "the applicant's name must be present in the family card",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "Family Ration Card",
+      "Income Certificate from VAO or Revenue Authority",
+      "Self-Declaration from Head of Family"
+    ],
+    "howToApply": "Obtain an income certificate from the VAO/Revenue authority and visit the District Collectorate CMCHIS enrollment centre with your ration card and Aadhaar.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/cmchis",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-mahatma_jyotirao_phule_jan_arogy-48cec9dd",
+    "schemeName": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+    "benefit": "Cashless hospitalization coverage up to ₹5 lakh per family per year for secondary and tertiary care across Maharashtra.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "state",
+        "operator": "==",
+        "value": "Maharashtra",
+        "unit": null,
+        "sourceQuote": "From 1st July 2024, it ensures comprehensive, cashless healthcare for the entire population of Maharashtra.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must hold a Yellow, Orange, Antyodaya, Annapurna, or White ration card, or a Maharashtra domicile certificate.",
+        "sourceQuote": "Category A: Families holding Yellow, Antyodaya Anna Yojana (AAY), Annapurna Yojna and Orange Ration Card. ... White ration card holder families (including Govt./Semi Gov employees).",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card (Yellow/Orange/AAY/White)",
+      "Maharashtra Domicile Certificate (if no ration card)"
+    ],
+    "howToApply": "Visit any empanelled government or private network hospital in Maharashtra with your ration card and Aadhaar to avail cashless treatment.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/mjpjay",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_surakshit_matritv-d3ba075a",
+    "schemeName": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+    "benefit": "Free specialist antenatal check-ups, diagnostics, and high-risk pregnancy care on the 9th of every month for women in 2nd/3rd trimester.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant must be a pregnant woman in her 2nd or 3rd trimester of pregnancy.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a pregnant Indian citizen beyond 12 weeks of gestation (13-40 weeks) attending on the 9th of the month.",
+        "sourceQuote": "The applicant must have completed the first trimester of pregnancy (beyond 12 weeks of gestation). The applicant must be in 2nd trimester (13-28 weeks) or 3rd trimester (29-40 weeks) of pregnancy.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Mother and Child Protection (MCP) Card",
+      "Aadhaar Card or Identity Proof",
+      "Previous Antenatal Check-up Records"
+    ],
+    "howToApply": "Visit any designated government health facility (PHC, CHC, or District Hospital) on the 9th of every month with your MCP card for free check-ups.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pmsma",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-surakshit_matritva_aashwasan_yoj-c32a62d1",
+    "schemeName": "Surakshit Matritva Aashwasan Yojana (SUMAN)",
+    "benefit": "Zero-expense quality maternity care, C-section delivery, transport, and newborn treatment up to 6 months after delivery.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "Pregnant women from all categories, including APL and BPL, are eligible to get the benefits.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Applicable to pregnant women, lactating mothers up to 6 months after delivery, and sick newborns aged 0 to 6 months.",
+        "sourceQuote": "Newborns aged 0 to 6 months old will be able to avail the benefits of this scheme. After delivery, lactating mothers up to 6 months from delivery are also eligible for this scheme.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Identity Proof (Aadhaar or Voter ID)",
+      "Hospital Pregnancy Details",
+      "Address Proof"
+    ],
+    "howToApply": "Visit your nearest government civil hospital or primary health centre with pregnancy details and identity proof to register for SUMAN benefits.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/suman",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_bhartiya_janausha-81fc665d",
+    "schemeName": "Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP)",
+    "benefit": "Quality generic medicines at 50-80% lower prices for all citizens, plus ₹2 lakh special incentive for SC/ST/women/Divyang Kendra operators.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "All Indian citizens can buy generic medicines at Janaushadhi Kendras; entrepreneurs opening a Kendra need a pharmacist and retail drug license.",
+        "sourceQuote": "Under the scheme, dedicated outlets known as Janaushadhi Kendras are opened to make quality generic medicines available to all at affordable prices.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Doctor Prescription (for buying medicines)",
+      "Aadhaar Card (for Kendra applicants)",
+      "Pharmacist Registration Certificate",
+      "Retail Drug License & Lease Agreement"
+    ],
+    "howToApply": "Purchase generic medicines directly from any nearby Janaushadhi Kendra; entrepreneurs can apply to open a Kendra online at janaushadhi.gov.in.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pmbjp",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-nikshay_poshan_yojana_npy-3a78579a",
+    "schemeName": "Nikshay Poshan Yojana (NPY)",
+    "benefit": "Monthly DBT financial assistance of ₹1,000 for nutritional support to all notified tuberculosis (TB) patients during treatment.",
+    "rules": [
+      {
+        "kind": "manual_check",
+        "description": "Must be diagnosed with tuberculosis (TB) and notified or registered on the government Ni-kshay portal.",
+        "sourceQuote": "Under the Ni-Kshay Poshan Yojana (NPY), financial support for TB patients' nutrition has been increased from ₹500 to ₹1,000 per month, providing ₹3,000 to ₹6,000 per patient throughout treatment. The patient must be registered and notified on the NIKSHAY portal.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "TB Diagnosis & Ni-kshay Notification Record",
+      "Bank Account Passbook"
+    ],
+    "howToApply": "No separate online form is needed; your treating government or private health facility notifies your TB case on the Ni-kshay portal for monthly DBT.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/nikshay",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-janani_suraksha_yojana_jsy-c422b4c0",
+    "schemeName": "Janani Suraksha Yojana (JSY)",
+    "benefit": "One-time cash assistance of ₹600 to ₹1,400 for pregnant women delivering in government or accredited private health institutions.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant must be a pregnant woman.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "The applicant must be from a Below Poverty Line (BPL) household.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "category",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ],
+            "unit": null,
+            "sourceQuote": "The applicant must be a Scheduled Caste (SC)/Scheduled Tribe (ST) woman.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "state",
+            "operator": "in",
+            "value": [
+              "Assam",
+              "Bihar",
+              "Chhattisgarh",
+              "Jammu and Kashmir",
+              "Jharkhand",
+              "Madhya Pradesh",
+              "Odisha",
+              "Rajasthan",
+              "Uttar Pradesh",
+              "Uttarakhand"
+            ],
+            "unit": null,
+            "sourceQuote": "In Low Performing States (Bihar, UP, MP, Rajasthan, Jharkhand, Chhattisgarh, Orissa, J&K, Assam, Uttarakhand): all women regardless of BPL status",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "The applicant must meet specific eligibility criteria related to the state type (Low Performing State or High Performing State), Below Poverty Line or Scheduled Caste/Scheduled Tribe status",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a pregnant woman registered for antenatal care and delivering at a government or accredited private health facility.",
+        "sourceQuote": "and deliver in a government health center or an accredited private institution for institutional delivery benefits.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "Mother and Child Protection (MCP) Card",
+      "BPL or SC/ST Certificate (if applicable)",
+      "Bank Account Passbook"
+    ],
+    "howToApply": "Register for antenatal care with an ASHA or ANM at your nearest Anganwadi or Primary Health Centre and deliver at a government or accredited hospital.",
+    "sourceFile": "https://nhm.gov.in/index1.php?lang=1&level=3&lid=309&sublinkid=841",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-pradhan_mantri_matru_vandana_yoj-23866d35",
+    "schemeName": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "benefit": "Cash incentive of ₹5,000 for the first child and ₹6,000 for a second girl child to support pregnant and lactating women.",
+    "rules": [
+      {
+        "kind": "condition",
+        "field": "gender",
+        "operator": "==",
+        "value": "female",
+        "unit": null,
+        "sourceQuote": "The applicant should be of at least 19 years old and a pregnant women.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "condition",
+        "field": "age",
+        "operator": ">=",
+        "value": 19,
+        "unit": "years",
+        "sourceQuote": "The applicant should be of at least 19 years old and a pregnant women.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "annual_household_income",
+            "operator": "<=",
+            "value": 800000,
+            "unit": "INR",
+            "sourceQuote": "Women whose net family income is less than Rs. 8 Lakh per annum.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "category",
+            "operator": "in",
+            "value": [
+              "SC",
+              "ST"
+            ],
+            "unit": null,
+            "sourceQuote": "Women belonging to scheduled castes and scheduled tribes.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_disability",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Women who are partially (40%) or fully disabled (Divyang Jan)",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "Women holder of BPL Ration Card.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Holds MGNREGA job card, e-Shram card, PM-JAY, NFSA ration card, PM-KISAN, or is a pregnant/lactating AWW, AWH, or ASHA.",
+            "sourceQuote": "Women holding MGNREGA Job Card. Women farmers who are beneficiaries under Kisan Samman Nidhi. Women holding e-Shram card. Women Beneficiaries under Pradhan Mantri Jan Aarogya Yojana (PMJAY) under Ayushman Bharat.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "Criteria for determining socially and economically disadvantaged sections of society are the following: Women belonging to scheduled castes and scheduled tribes. Women who are partially (40%) or fully disabled (Divyang Jan) Women holder of BPL Ration Card.",
+        "pageNumber": 1
+      },
+      {
+        "kind": "manual_check",
+        "description": "Must be a pregnant or lactating woman for the first live birth or second child (if a girl) within the scheme cutoff period.",
+        "sourceQuote": "The maternity benefit is to be provided to a woman for the first two living children provided the second child is a girl.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [
+      {
+        "kind": "condition",
+        "field": "is_government_employee",
+        "operator": "==",
+        "value": true,
+        "unit": null,
+        "sourceQuote": "All pregnant women and lactating mothers in regular employment with the Central Government or State Government or Public Sector Undertaking or those who are in receipt of similar benefits under any law for the time being in force shall not be entitled to benefits under PMMVY.",
+        "pageNumber": 1
+      }
+    ],
+    "documents": [
+      "Aadhaar Card",
+      "MCP or RCH Card",
+      "Eligibility Category Proof",
+      "Aadhaar-linked Bank Passbook",
+      "Child Birth & Immunization Record"
+    ],
+    "howToApply": "Register online at pmmvy.wcd.gov.in under Citizen Login or apply through your nearest Anganwadi Centre or ASHA worker.",
+    "sourceFile": "https://www.myscheme.gov.in/schemes/pmmvy",
+    "approved": false,
+    "isSample": false
+  },
+  {
+    "id": "pdf-ayushman_bharat_pradhan_mantri_j-a305a591",
+    "schemeName": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "benefit": "Cashless health cover of ₹5 lakh per family per year for secondary and tertiary hospitalization, including all seniors aged 70+.",
+    "rules": [
+      {
+        "kind": "group",
+        "logic": "OR",
+        "items": [
+          {
+            "kind": "condition",
+            "field": "age",
+            "operator": ">=",
+            "value": 70,
+            "unit": "years",
+            "sourceQuote": "covering approximately 62 crore beneficiaries, including all senior citizens above 70 years of age irrespective of socio-economic status, with health coverage of ₹5 lakh per family per year.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_bpl_card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "AB PM-JAY is the largest health assurance scheme providing an insurance cover of Rs. 5 lakh per family per year for secondary and tertiary care hospitalisation. The AB PM-JAY supports 15 crore poor and vulnerable entitled families",
+            "pageNumber": 1
+          },
+          {
+            "kind": "condition",
+            "field": "has_antyodaya_card",
+            "operator": "==",
+            "value": true,
+            "unit": null,
+            "sourceQuote": "The AB PM-JAY supports 15 crore poor and vulnerable entitled families, as well as 55 crore beneficiaries from the bottom 40% of the Indian population.",
+            "pageNumber": 1
+          },
+          {
+            "kind": "manual_check",
+            "description": "Verify family inclusion under SECC 2011 rural deprivation or urban occupational categories on beneficiary.nha.gov.in.",
+            "sourceQuote": "cover up to Rs.5 lakh per family per year for secondary and tertiary care hospitalization to over 10.74 crore entitled beneficiary families listed as per SECC 2011.",
+            "pageNumber": 1
+          }
+        ],
+        "sourceQuote": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana, covering approximately 62 crore beneficiaries, including all senior citizens above 70 years of age irrespective of socio-economic status, with health coverage of ₹5 lakh per family per year.",
+        "pageNumber": 1
+      }
+    ],
+    "exclusions": [],
+    "documents": [
+      "Aadhaar Card",
+      "Ration Card",
+      "Family ID or SECC Record",
+      "Age Proof (for 70+ senior citizens)"
+    ],
+    "howToApply": "Visit beneficiary.nha.gov.in or use the Ayushman App, complete Aadhaar-based e-KYC, and download your Ayushman Card or verify at an empanelled hospital.",
+    "sourceFile": "https://beneficiary.nha.gov.in/",
+    "approved": false,
+    "isSample": false
+  }
+]

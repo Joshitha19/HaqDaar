@@ -33,7 +33,27 @@ const COL_CONFIG = "haqdaar_config";
 const COL_UPLOADS = "haqdaar_uploads";
 const MAX_FIRESTORE_FILE_BYTES = 700 * 1024;
 
-let schemes: Scheme[] = structuredClone(SAMPLE_SCHEMES);
+function loadDefaultSeedSchemes(): Scheme[] {
+  const sample = structuredClone(SAMPLE_SCHEMES);
+  if (process.env.NODE_TEST_CONTEXT) return sample;
+  try {
+    const seedPath = path.resolve(import.meta.dirname, "..", "seed", "real-schemes.json");
+    if (!fs.existsSync(seedPath)) return sample;
+    const extra = JSON.parse(fs.readFileSync(seedPath, "utf8")) as Scheme[];
+    if (!Array.isArray(extra)) return sample;
+    const byId = new Map<string, Scheme>();
+    for (const s of [...extra, ...sample]) {
+      if (s && typeof s.id === "string" && s.id) {
+        byId.set(s.id, s);
+      }
+    }
+    return Array.from(byId.values());
+  } catch {
+    return sample;
+  }
+}
+
+let schemes: Scheme[] = loadDefaultSeedSchemes();
 let userAccounts: UserAccount[] = [];
 const userProfiles = new Map<string, UserProfile>();
 let applications: SchemeApplication[] = [];
@@ -260,7 +280,7 @@ export async function initStore(): Promise<void> {
     ]);
 
     if (schemeSnap.empty) {
-      schemes = structuredClone(SAMPLE_SCHEMES);
+      schemes = loadDefaultSeedSchemes();
       await Promise.all(
         schemes.map((s) => db.collection(COL_SCHEMES).doc(s.id).set(s))
       );
